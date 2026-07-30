@@ -1,0 +1,11 @@
+{
+  "torch_version": "2.13.0+cu130",
+  "pyg_version": "2.8.0.post1",
+  "device": "cuda:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8.0 GiB)",
+  "num_nodes": 2708,
+  "num_edges": 10556,
+  "num_features": 1433,
+  "num_classes": 7,
+  "best_val_accuracy": 0.796000063419342,
+  "test_accuracy": 0.8180000185966492
+}

@@ -1,0 +1,59 @@
+# ChainSentinel - central experiment configuration
+# Every script reads this file. Changing a value here changes it everywhere.
+
+seed: 42
+# Multi-seed runs for GNN stability reporting (blueprint requires >= 3).
+seeds: [42, 43, 44, 45, 46]
+
+paths:
+  raw_dir: dataset                    # the three provided Elliptic CSVs
+  processed_dir: data/processed       # elliptic_pyg.pt lives here
+  results_dir: results
+
+# Strict temporal split (inclusive bounds on time_step).
+split:
+  train: [1, 34]
+  val: [35, 42]
+  test: [43, 49]
+
+graph:
+  # Elliptic edges are directed payment relationships. We keep them directed by
+  # default and test the reverse-edge variant as an explicit ablation (Step 7.3).
+  directed: true
+
+model:
+  hidden_dim: 128        # GraphSAGE hidden width
+  gat_hidden: 32         # per-head width; 32 * 4 heads = 128 to match GraphSAGE
+  gat_heads: 4
+  dropout: 0.3
+  num_classes: 2
+
+train:
+  lr: 0.01
+  weight_decay: 5.0e-4
+  epochs: 200
+  eval_every: 10
+  # Checkpoint selection metric, computed on validation only.
+  selection_metric: pr_auc
+
+eval:
+  k_values: [100, 500, 1000]
+  capacity_fractions: [0.001, 0.005, 0.01, 0.02, 0.05]
+  calibration_bins: 10
+  # Threshold is chosen on validation and frozen before touching test.
+  threshold_objective: f1
+
+baselines:
+  logreg:
+    max_iter: 1000
+    class_weight: balanced
+  random_forest:
+    n_estimators: 300
+    class_weight: balanced
+    n_jobs: -1
+    min_samples_leaf: 1
+
+explain:
+  num_hops: 2
+  gnnexplainer_epochs: 200
+  top_k_features: 10

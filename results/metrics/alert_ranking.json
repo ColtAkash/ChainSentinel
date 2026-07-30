@@ -1,0 +1,579 @@
+{
+  "test_window": [
+    43,
+    49
+  ],
+  "n_labelled_test": 6687,
+  "n_illicit_test": 169,
+  "precision_at_k": {
+    "logistic_regression": {
+      "100": 0.03,
+      "500": 0.042,
+      "1000": 0.041
+    },
+    "random_forest": {
+      "100": 0.03,
+      "500": 0.018,
+      "1000": 0.026
+    },
+    "graphsage": {
+      "100": 0.03,
+      "500": 0.016,
+      "1000": 0.041
+    },
+    "gat": {
+      "100": 0.03,
+      "500": 0.028,
+      "1000": 0.031
+    }
+  },
+  "recall_at_k": {
+    "logistic_regression": {
+      "100": 0.01775147928994083,
+      "500": 0.1242603550295858,
+      "1000": 0.24260355029585798
+    },
+    "random_forest": {
+      "100": 0.01775147928994083,
+      "500": 0.05325443786982249,
+      "1000": 0.15384615384615385
+    },
+    "graphsage": {
+      "100": 0.01775147928994083,
+      "500": 0.047337278106508875,
+      "1000": 0.24260355029585798
+    },
+    "gat": {
+      "100": 0.01775147928994083,
+      "500": 0.08284023668639054,
+      "1000": 0.1834319526627219
+    }
+  },
+  "capacity_analysis": {
+    "logistic_regression": [
+      {
+        "capacity_fraction": 0.001,
+        "n_alerts": 7,
+        "precision": 0.14285714285714285,
+        "recall": 0.005917159763313609
+      },
+      {
+        "capacity_fraction": 0.005,
+        "n_alerts": 33,
+        "precision": 0.06060606060606061,
+        "recall": 0.011834319526627219
+      },
+      {
+        "capacity_fraction": 0.01,
+        "n_alerts": 67,
+        "precision": 0.029850746268656716,
+        "recall": 0.011834319526627219
+      },
+      {
+        "capacity_fraction": 0.02,
+        "n_alerts": 134,
+        "precision": 0.04477611940298507,
+        "recall": 0.03550295857988166
+      },
+      {
+        "capacity_fraction": 0.05,
+        "n_alerts": 334,
+        "precision": 0.041916167664670656,
+        "recall": 0.08284023668639054
+      }
+    ],
+    "random_forest": [
+      {
+        "capacity_fraction": 0.001,
+        "n_alerts": 7,
+        "precision": 0.42857142857142855,
+        "recall": 0.01775147928994083
+      },
+      {
+        "capacity_fraction": 0.005,
+        "n_alerts": 33,
+        "precision": 0.09090909090909091,
+        "recall": 0.01775147928994083
+      },
+      {
+        "capacity_fraction": 0.01,
+        "n_alerts": 67,
+        "precision": 0.04477611940298507,
+        "recall": 0.01775147928994083
+      },
+      {
+        "capacity_fraction": 0.02,
+        "n_alerts": 134,
+        "precision": 0.029850746268656716,
+        "recall": 0.023668639053254437
+      },
+      {
+        "capacity_fraction": 0.05,
+        "n_alerts": 334,
+        "precision": 0.017964071856287425,
+        "recall": 0.03550295857988166
+      }
+    ],
+    "graphsage": [
+      {
+        "capacity_fraction": 0.001,
+        "n_alerts": 7,
+        "precision": 0.14285714285714285,
+        "recall": 0.005917159763313609
+      },
+      {
+        "capacity_fraction": 0.005,
+        "n_alerts": 33,
+        "precision": 0.06060606060606061,
+        "recall": 0.011834319526627219
+      },
+      {
+        "capacity_fraction": 0.01,
+        "n_alerts": 67,
+        "precision": 0.029850746268656716,
+        "recall": 0.011834319526627219
+      },
+      {
+        "capacity_fraction": 0.02,
+        "n_alerts": 134,
+        "precision": 0.022388059701492536,
+        "recall": 0.01775147928994083
+      },
+      {
+        "capacity_fraction": 0.05,
+        "n_alerts": 334,
+        "precision": 0.008982035928143712,
+        "recall": 0.01775147928994083
+      }
+    ],
+    "gat": [
+      {
+        "capacity_fraction": 0.001,
+        "n_alerts": 7,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "capacity_fraction": 0.005,
+        "n_alerts": 33,
+        "precision": 0.030303030303030304,
+        "recall": 0.005917159763313609
+      },
+      {
+        "capacity_fraction": 0.01,
+        "n_alerts": 67,
+        "precision": 0.014925373134328358,
+        "recall": 0.005917159763313609
+      },
+      {
+        "capacity_fraction": 0.02,
+        "n_alerts": 134,
+        "precision": 0.022388059701492536,
+        "recall": 0.01775147928994083
+      },
+      {
+        "capacity_fraction": 0.05,
+        "n_alerts": 334,
+        "precision": 0.023952095808383235,
+        "recall": 0.047337278106508875
+      }
+    ]
+  },
+  "per_timestep": {
+    "logistic_regression": {
+      "43": {
+        "n_labelled": 1370,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.017518248175182483,
+        "precision": 0.014084507042253521,
+        "recall": 0.08333333333333333,
+        "f1": 0.024096385542168676,
+        "pr_auc": 0.029343121818452465,
+        "roc_auc": 0.7149578999504705,
+        "mean_predicted_risk": 0.2956742714889191,
+        "n_alerts": 142
+      },
+      "44": {
+        "n_labelled": 1591,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.01508485229415462,
+        "precision": 0.028368794326241134,
+        "recall": 0.16666666666666666,
+        "f1": 0.048484848484848485,
+        "pr_auc": 0.029552967615717515,
+        "roc_auc": 0.5749840459476707,
+        "mean_predicted_risk": 0.43261322236018296,
+        "n_alerts": 141
+      },
+      "45": {
+        "n_labelled": 1221,
+        "n_illicit": 5,
+        "illicit_prevalence": 0.004095004095004095,
+        "precision": 0.009345794392523364,
+        "recall": 0.2,
+        "f1": 0.017857142857142856,
+        "pr_auc": 0.013783675543999901,
+        "roc_auc": 0.7850328947368421,
+        "mean_predicted_risk": 0.25534793499503816,
+        "n_alerts": 107
+      },
+      "46": {
+        "n_labelled": 712,
+        "n_illicit": 2,
+        "illicit_prevalence": 0.0028089887640449437,
+        "precision": 0.045454545454545456,
+        "recall": 1.0,
+        "f1": 0.08695652173913045,
+        "pr_auc": 0.2857142857142857,
+        "roc_auc": 0.9813380281690142,
+        "mean_predicted_risk": 0.18098935043860137,
+        "n_alerts": 44
+      },
+      "47": {
+        "n_labelled": 846,
+        "n_illicit": 22,
+        "illicit_prevalence": 0.026004728132387706,
+        "precision": 0.02702702702702703,
+        "recall": 0.045454545454545456,
+        "f1": 0.03389830508474577,
+        "pr_auc": 0.06674066570930272,
+        "roc_auc": 0.8143203883495146,
+        "mean_predicted_risk": 0.21274188306102526,
+        "n_alerts": 37
+      },
+      "48": {
+        "n_labelled": 471,
+        "n_illicit": 36,
+        "illicit_prevalence": 0.07643312101910828,
+        "precision": 0.47368421052631576,
+        "recall": 0.25,
+        "f1": 0.32727272727272727,
+        "pr_auc": 0.40154578552312264,
+        "roc_auc": 0.9236909323116219,
+        "mean_predicted_risk": 0.1617432737743,
+        "n_alerts": 19
+      },
+      "49": {
+        "n_labelled": 476,
+        "n_illicit": 56,
+        "illicit_prevalence": 0.11764705882352941,
+        "precision": 0.09090909090909091,
+        "recall": 0.03571428571428571,
+        "f1": 0.05128205128205127,
+        "pr_auc": 0.2900812606658223,
+        "roc_auc": 0.8279336734693877,
+        "mean_predicted_risk": 0.23314502327157544,
+        "n_alerts": 22
+      }
+    },
+    "random_forest": {
+      "43": {
+        "n_labelled": 1370,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.017518248175182483,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.04725948596463543,
+        "roc_auc": 0.818861441307578,
+        "mean_predicted_risk": 0.0737396593673966,
+        "n_alerts": 1
+      },
+      "44": {
+        "n_labelled": 1591,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.01508485229415462,
+        "precision": 0.1,
+        "recall": 0.041666666666666664,
+        "f1": 0.058823529411764705,
+        "pr_auc": 0.07392369029285795,
+        "roc_auc": 0.7759918102531376,
+        "mean_predicted_risk": 0.09233815210559398,
+        "n_alerts": 10
+      },
+      "45": {
+        "n_labelled": 1221,
+        "n_illicit": 5,
+        "illicit_prevalence": 0.004095004095004095,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.010174899919481962,
+        "roc_auc": 0.7632401315789474,
+        "mean_predicted_risk": 0.08535353535353536,
+        "n_alerts": 6
+      },
+      "46": {
+        "n_labelled": 712,
+        "n_illicit": 2,
+        "illicit_prevalence": 0.0028089887640449437,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "pr_auc": 0.5069444444444444,
+        "roc_auc": 0.9014084507042254,
+        "mean_predicted_risk": 0.06043539325842697,
+        "n_alerts": 4
+      },
+      "47": {
+        "n_labelled": 846,
+        "n_illicit": 22,
+        "illicit_prevalence": 0.026004728132387706,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.0437580387127579,
+        "roc_auc": 0.7135370697263902,
+        "mean_predicted_risk": 0.053888888888888896,
+        "n_alerts": 1
+      },
+      "48": {
+        "n_labelled": 471,
+        "n_illicit": 36,
+        "illicit_prevalence": 0.07643312101910828,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.16526595360902396,
+        "roc_auc": 0.7963601532567051,
+        "mean_predicted_risk": 0.04207360226468507,
+        "n_alerts": 0
+      },
+      "49": {
+        "n_labelled": 476,
+        "n_illicit": 56,
+        "illicit_prevalence": 0.11764705882352941,
+        "precision": 0.3333333333333333,
+        "recall": 0.017857142857142856,
+        "f1": 0.03389830508474576,
+        "pr_auc": 0.267920477023162,
+        "roc_auc": 0.8211947278911564,
+        "mean_predicted_risk": 0.06583333333333333,
+        "n_alerts": 3
+      }
+    },
+    "graphsage": {
+      "43": {
+        "n_labelled": 1370,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.017518248175182483,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.03747992250019853,
+        "roc_auc": 0.7599678058444775,
+        "mean_predicted_risk": 0.021606653928756714,
+        "n_alerts": 17
+      },
+      "44": {
+        "n_labelled": 1591,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.01508485229415462,
+        "precision": 0.07692307692307693,
+        "recall": 0.041666666666666664,
+        "f1": 0.05405405405405406,
+        "pr_auc": 0.03716225472625914,
+        "roc_auc": 0.5651988938523718,
+        "mean_predicted_risk": 0.02368181012570858,
+        "n_alerts": 13
+      },
+      "45": {
+        "n_labelled": 1221,
+        "n_illicit": 5,
+        "illicit_prevalence": 0.004095004095004095,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.012759566780227608,
+        "roc_auc": 0.7751644736842106,
+        "mean_predicted_risk": 0.010260744951665401,
+        "n_alerts": 5
+      },
+      "46": {
+        "n_labelled": 712,
+        "n_illicit": 2,
+        "illicit_prevalence": 0.0028089887640449437,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "pr_auc": 0.5416666666666666,
+        "roc_auc": 0.9845070422535211,
+        "mean_predicted_risk": 0.008262579329311848,
+        "n_alerts": 2
+      },
+      "47": {
+        "n_labelled": 846,
+        "n_illicit": 22,
+        "illicit_prevalence": 0.026004728132387706,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.07248854636817861,
+        "roc_auc": 0.8077559576345985,
+        "mean_predicted_risk": 0.016337256878614426,
+        "n_alerts": 5
+      },
+      "48": {
+        "n_labelled": 471,
+        "n_illicit": 36,
+        "illicit_prevalence": 0.07643312101910828,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.26936193011369325,
+        "roc_auc": 0.8844189016602809,
+        "mean_predicted_risk": 0.024734774604439735,
+        "n_alerts": 9
+      },
+      "49": {
+        "n_labelled": 476,
+        "n_illicit": 56,
+        "illicit_prevalence": 0.11764705882352941,
+        "precision": 0.024390243902439025,
+        "recall": 0.017857142857142856,
+        "f1": 0.020618556701030927,
+        "pr_auc": 0.1279505529083544,
+        "roc_auc": 0.5840986394557823,
+        "mean_predicted_risk": 0.12086022645235062,
+        "n_alerts": 41
+      }
+    },
+    "gat": {
+      "43": {
+        "n_labelled": 1370,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.017518248175182483,
+        "precision": 0.015384615384615385,
+        "recall": 0.041666666666666664,
+        "f1": 0.02247191011235955,
+        "pr_auc": 0.027412786299534503,
+        "roc_auc": 0.6632924715205548,
+        "mean_predicted_risk": 0.15766574442386627,
+        "n_alerts": 65
+      },
+      "44": {
+        "n_labelled": 1591,
+        "n_illicit": 24,
+        "illicit_prevalence": 0.01508485229415462,
+        "precision": 0.07692307692307693,
+        "recall": 0.041666666666666664,
+        "f1": 0.05405405405405406,
+        "pr_auc": 0.02095017775158208,
+        "roc_auc": 0.5404701127419699,
+        "mean_predicted_risk": 0.1675700843334198,
+        "n_alerts": 13
+      },
+      "45": {
+        "n_labelled": 1221,
+        "n_illicit": 5,
+        "illicit_prevalence": 0.004095004095004095,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.007352235135502722,
+        "roc_auc": 0.6745065789473684,
+        "mean_predicted_risk": 0.08173863589763641,
+        "n_alerts": 10
+      },
+      "46": {
+        "n_labelled": 712,
+        "n_illicit": 2,
+        "illicit_prevalence": 0.0028089887640449437,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.12673010380622837,
+        "roc_auc": 0.5922535211267606,
+        "mean_predicted_risk": 0.07183218747377396,
+        "n_alerts": 0
+      },
+      "47": {
+        "n_labelled": 846,
+        "n_illicit": 22,
+        "illicit_prevalence": 0.026004728132387706,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.06948448482454633,
+        "roc_auc": 0.8027912621359223,
+        "mean_predicted_risk": 0.07175979763269424,
+        "n_alerts": 0
+      },
+      "48": {
+        "n_labelled": 471,
+        "n_illicit": 36,
+        "illicit_prevalence": 0.07643312101910828,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.26268096759162873,
+        "roc_auc": 0.8675606641123882,
+        "mean_predicted_risk": 0.066776342689991,
+        "n_alerts": 1
+      },
+      "49": {
+        "n_labelled": 476,
+        "n_illicit": 56,
+        "illicit_prevalence": 0.11764705882352941,
+        "precision": 0.16666666666666666,
+        "recall": 0.017857142857142856,
+        "f1": 0.03225806451612903,
+        "pr_auc": 0.11969174230907846,
+        "roc_auc": 0.5325680272108844,
+        "mean_predicted_risk": 0.15173229575157166,
+        "n_alerts": 6
+      }
+    }
+  },
+  "prevalence_and_risk_drift": {
+    "43": {
+      "illicit_prevalence": 0.017518248175182483,
+      "mean_risk_logistic_regression": 0.2956742714889191,
+      "mean_risk_random_forest": 0.0737396593673966,
+      "mean_risk_graphsage": 0.021606653928756714,
+      "mean_risk_gat": 0.15766574442386627
+    },
+    "44": {
+      "illicit_prevalence": 0.01508485229415462,
+      "mean_risk_logistic_regression": 0.43261322236018296,
+      "mean_risk_random_forest": 0.09233815210559398,
+      "mean_risk_graphsage": 0.02368181012570858,
+      "mean_risk_gat": 0.1675700843334198
+    },
+    "45": {
+      "illicit_prevalence": 0.004095004095004095,
+      "mean_risk_logistic_regression": 0.25534793499503816,
+      "mean_risk_random_forest": 0.08535353535353536,
+      "mean_risk_graphsage": 0.010260744951665401,
+      "mean_risk_gat": 0.08173863589763641
+    },
+    "46": {
+      "illicit_prevalence": 0.0028089887640449437,
+      "mean_risk_logistic_regression": 0.18098935043860137,
+      "mean_risk_random_forest": 0.06043539325842697,
+      "mean_risk_graphsage": 0.008262579329311848,
+      "mean_risk_gat": 0.07183218747377396
+    },
+    "47": {
+      "illicit_prevalence": 0.026004728132387706,
+      "mean_risk_logistic_regression": 0.21274188306102526,
+      "mean_risk_random_forest": 0.053888888888888896,
+      "mean_risk_graphsage": 0.016337256878614426,
+      "mean_risk_gat": 0.07175979763269424
+    },
+    "48": {
+      "illicit_prevalence": 0.07643312101910828,
+      "mean_risk_logistic_regression": 0.1617432737743,
+      "mean_risk_random_forest": 0.04207360226468507,
+      "mean_risk_graphsage": 0.024734774604439735,
+      "mean_risk_gat": 0.066776342689991
+    },
+    "49": {
+      "illicit_prevalence": 0.11764705882352941,
+      "mean_risk_logistic_regression": 0.23314502327157544,
+      "mean_risk_random_forest": 0.06583333333333333,
+      "mean_risk_graphsage": 0.12086022645235062,
+      "mean_risk_gat": 0.15173229575157166
+    }
+  }
+}

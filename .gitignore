@@ -1,0 +1,27 @@
+# Datasets are large and licence-restricted - never commit them.
+dataset/
+data/
+*.csv
+*.pt
+
+# Keep the small, shareable result artefacts (metrics JSON, figures) but not the
+# heavy intermediates. Note: app/artifacts/inference.npz IS committed on purpose -
+# it is the precomputed serving payload the demo needs, and it is only ~5 MB.
+results/checkpoints/
+results/predictions/*.csv
+results/predictions/*.npy
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

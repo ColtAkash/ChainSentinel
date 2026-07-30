@@ -1,0 +1,31 @@
+{
+  "A_label_mismatches": 0,
+  "A_feature_row_mismatches": 0,
+  "B_scaler_train_only": true,
+  "B_scaled_means": {
+    "train": -7.919396249889132e-10,
+    "val": 0.18417710065841675,
+    "test": 0.18613915145397186
+  },
+  "C_exact_duplicate_rows_global": 15,
+  "C_train_rows_in_val": 0,
+  "C_train_rows_in_test": 0,
+  "D_mean_shift": {
+    "val": 0.29936134815216064,
+    "test": 0.29807478189468384
+  },
+  "D_domain_auc": {
+    "train_vs_val": 0.9999995020526313,
+    "train_vs_test": 0.9999999446544071
+  },
+  "E_shuffled_label_val_pr_auc": 0.11158531186636111,
+  "E_real_val_pr_auc": 0.918175615656321,
+  "E_real_test_pr_auc": 0.05387023742728336,
+  "E_oracle_within_test_pr_auc": 0.8388327341641093,
+  "F_val_pr_auc_at_test_prevalence": {
+    "mean": 0.8796633811393164,
+    "std": 0.022211108204444475,
+    "actual_test_pr_auc": 0.05387023742728336
+  },
+  "audit_passed": true
+}

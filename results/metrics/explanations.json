@@ -1,0 +1,5330 @@
+{
+  "model": "graphsage",
+  "threshold": 0.758393406867981,
+  "num_hops": 2,
+  "note": "Elliptic feature columns are anonymised. Feature attributions are reported as column indices and local/aggregated block membership only; no semantic names are invented.",
+  "examples": {
+    "highest_risk_true_illicit": [
+      {
+        "node_index": 189916,
+        "tx_id": 75078587,
+        "risk": 0.9999595880508423,
+        "true_label": "illicit",
+        "time_step": 46,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 189725,
+              "tx_id": 195422142,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.7623351595830172e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 189915,
+              "tx_id": 16729638,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 7.2455418401173866e-12,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 189916,
+              "tx_id": 75078587,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 46,
+              "risk": 0.9999595880508423,
+              "predicted_class": "illicit",
+              "true_label": "illicit",
+              "is_center": true
+            },
+            {
+              "node_id": 189932,
+              "tx_id": 3641234,
+              "local_index": 3,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.0764249694660286e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 189933,
+              "tx_id": 15629510,
+              "local_index": 4,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.83740023664103e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190065,
+              "tx_id": 14112275,
+              "local_index": 5,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.389452164435312e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190066,
+              "tx_id": 194348508,
+              "local_index": 6,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.0005090865888632834,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190183,
+              "tx_id": 7877502,
+              "local_index": 7,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 6.29308549715546e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190272,
+              "tx_id": 196102697,
+              "local_index": 8,
+              "hop": 2,
+              "time_step": 46,
+              "risk": 0.07555284351110458,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190273,
+              "tx_id": 195422174,
+              "local_index": 9,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.0126237359363586e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190408,
+              "tx_id": 195421954,
+              "local_index": 10,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 5.488629176397808e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190415,
+              "tx_id": 66548181,
+              "local_index": 11,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.37243057199521e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190416,
+              "tx_id": 66548237,
+              "local_index": 12,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.0706501285540071e-07,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190439,
+              "tx_id": 194377859,
+              "local_index": 13,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 6.142070407832989e-09,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190441,
+              "tx_id": 194344837,
+              "local_index": 14,
+              "hop": 2,
+              "time_step": 46,
+              "risk": 0.003360038623213768,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190559,
+              "tx_id": 1637503,
+              "local_index": 15,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.292737722424775e-10,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190628,
+              "tx_id": 31409359,
+              "local_index": 16,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.2179207295459626e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190695,
+              "tx_id": 195422081,
+              "local_index": 17,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.4164267668093089e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190720,
+              "tx_id": 79590639,
+              "local_index": 18,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 6.615192887693411e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191102,
+              "tx_id": 194346751,
+              "local_index": 19,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.8588669920281973e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191141,
+              "tx_id": 195422182,
+              "local_index": 20,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 3.9950529753696173e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191147,
+              "tx_id": 195422191,
+              "local_index": 21,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9697501063346863,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191355,
+              "tx_id": 194344840,
+              "local_index": 22,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 7.247667326737428e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191496,
+              "tx_id": 194344843,
+              "local_index": 23,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.8084871317446414e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191531,
+              "tx_id": 29454726,
+              "local_index": 24,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.3593982467090026e-14,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 191604,
+              "tx_id": 195422155,
+              "local_index": 25,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.430010135867633e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191671,
+              "tx_id": 81543749,
+              "local_index": 26,
+              "hop": 2,
+              "time_step": 46,
+              "risk": 0.12370869517326355,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191747,
+              "tx_id": 11306533,
+              "local_index": 27,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.047878311373097e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191859,
+              "tx_id": 32998848,
+              "local_index": 28,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 5.038310046945327e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 191872,
+              "tx_id": 195422186,
+              "local_index": 29,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 3.0255143883550772e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191891,
+              "tx_id": 81543747,
+              "local_index": 30,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.00012964196503162384,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191980,
+              "tx_id": 66536378,
+              "local_index": 31,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9965375661849976,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192031,
+              "tx_id": 66576074,
+              "local_index": 32,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.2958667866769247e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192078,
+              "tx_id": 66477988,
+              "local_index": 33,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 4.537994755082764e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192297,
+              "tx_id": 195422283,
+              "local_index": 34,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.8076250600861385e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192354,
+              "tx_id": 195422285,
+              "local_index": 35,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.7353739167447202e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192443,
+              "tx_id": 66474360,
+              "local_index": 36,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.3123753888066858e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192473,
+              "tx_id": 66488442,
+              "local_index": 37,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.411265995760914e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192517,
+              "tx_id": 195422176,
+              "local_index": 38,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9683067798614502,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192555,
+              "tx_id": 194379293,
+              "local_index": 39,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9684475064277649,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192640,
+              "tx_id": 195422171,
+              "local_index": 40,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.5107485271291807e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192656,
+              "tx_id": 66510610,
+              "local_index": 41,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9687379598617554,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192696,
+              "tx_id": 66506397,
+              "local_index": 42,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.926876425743103,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192710,
+              "tx_id": 195422169,
+              "local_index": 43,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9713466763496399,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192845,
+              "tx_id": 195422125,
+              "local_index": 44,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.048999346792697906,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193161,
+              "tx_id": 195422334,
+              "local_index": 45,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.9892316888435744e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193180,
+              "tx_id": 194378009,
+              "local_index": 46,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.0006183647201396525,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193198,
+              "tx_id": 50306363,
+              "local_index": 47,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.6104004316730425e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193208,
+              "tx_id": 22204803,
+              "local_index": 48,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.849809774757613e-13,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 4,
+              "target": 2
+            },
+            {
+              "source": 25,
+              "target": 2
+            },
+            {
+              "source": 26,
+              "target": 6
+            },
+            {
+              "source": 14,
+              "target": 22
+            },
+            {
+              "source": 32,
+              "target": 2
+            },
+            {
+              "source": 27,
+              "target": 2
+            },
+            {
+              "source": 24,
+              "target": 2
+            },
+            {
+              "source": 20,
+              "target": 18
+            },
+            {
+              "source": 44,
+              "target": 2
+            },
+            {
+              "source": 6,
+              "target": 2
+            },
+            {
+              "source": 31,
+              "target": 2
+            },
+            {
+              "source": 30,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 2
+            },
+            {
+              "source": 12,
+              "target": 2
+            },
+            {
+              "source": 25,
+              "target": 27
+            },
+            {
+              "source": 19,
+              "target": 2
+            },
+            {
+              "source": 5,
+              "target": 2
+            },
+            {
+              "source": 29,
+              "target": 2
+            },
+            {
+              "source": 0,
+              "target": 2
+            },
+            {
+              "source": 9,
+              "target": 2
+            },
+            {
+              "source": 21,
+              "target": 2
+            },
+            {
+              "source": 35,
+              "target": 2
+            },
+            {
+              "source": 16,
+              "target": 2
+            },
+            {
+              "source": 41,
+              "target": 2
+            },
+            {
+              "source": 23,
+              "target": 2
+            },
+            {
+              "source": 42,
+              "target": 2
+            },
+            {
+              "source": 43,
+              "target": 2
+            },
+            {
+              "source": 33,
+              "target": 2
+            },
+            {
+              "source": 22,
+              "target": 23
+            },
+            {
+              "source": 38,
+              "target": 2
+            },
+            {
+              "source": 3,
+              "target": 2
+            },
+            {
+              "source": 39,
+              "target": 2
+            },
+            {
+              "source": 48,
+              "target": 2
+            },
+            {
+              "source": 40,
+              "target": 2
+            },
+            {
+              "source": 15,
+              "target": 2
+            },
+            {
+              "source": 17,
+              "target": 2
+            },
+            {
+              "source": 46,
+              "target": 2
+            },
+            {
+              "source": 37,
+              "target": 2
+            },
+            {
+              "source": 20,
+              "target": 2
+            },
+            {
+              "source": 10,
+              "target": 2
+            },
+            {
+              "source": 17,
+              "target": 8
+            },
+            {
+              "source": 18,
+              "target": 2
+            },
+            {
+              "source": 7,
+              "target": 2
+            },
+            {
+              "source": 45,
+              "target": 2
+            },
+            {
+              "source": 36,
+              "target": 2
+            },
+            {
+              "source": 8,
+              "target": 9
+            },
+            {
+              "source": 28,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 12
+            },
+            {
+              "source": 47,
+              "target": 2
+            },
+            {
+              "source": 13,
+              "target": 2
+            },
+            {
+              "source": 34,
+              "target": 2
+            },
+            {
+              "source": 22,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 49,
+            "n_edges": 53,
+            "n_one_hop": 45,
+            "n_one_hop_high_risk": 7,
+            "n_two_hop": 3,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.1515708056593187,
+            "mean_neighbourhood_risk": 0.14631891316618592,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 22.522327423095703,
+              "relative_importance": 0.017814958468079567
+            },
+            {
+              "feature_index": 156,
+              "block": "aggregated",
+              "importance": 15.054596900939941,
+              "relative_importance": 0.011908051557838917
+            },
+            {
+              "feature_index": 90,
+              "block": "local",
+              "importance": 13.070634841918945,
+              "relative_importance": 0.010338755324482918
+            },
+            {
+              "feature_index": 154,
+              "block": "aggregated",
+              "importance": 12.869224548339844,
+              "relative_importance": 0.010179441422224045
+            },
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 12.670385360717773,
+              "relative_importance": 0.010022161528468132
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 10.412769317626953,
+              "relative_importance": 0.008236407302320004
+            },
+            {
+              "feature_index": 143,
+              "block": "aggregated",
+              "importance": 10.278746604919434,
+              "relative_importance": 0.008130396716296673
+            },
+            {
+              "feature_index": 144,
+              "block": "aggregated",
+              "importance": 9.74642562866211,
+              "relative_importance": 0.007709335535764694
+            },
+            {
+              "feature_index": 141,
+              "block": "aggregated",
+              "importance": 9.60887336730957,
+              "relative_importance": 0.007600532844662666
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 9.331390380859375,
+              "relative_importance": 0.007381046190857887
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 192710,
+              "target": 189916,
+              "importance": 0.09044694900512695
+            },
+            {
+              "source": 191147,
+              "target": 189916,
+              "importance": 0.09002920240163803
+            },
+            {
+              "source": 192845,
+              "target": 189916,
+              "importance": 0.08978963643312454
+            },
+            {
+              "source": 192656,
+              "target": 189916,
+              "importance": 0.08945150673389435
+            },
+            {
+              "source": 191980,
+              "target": 189916,
+              "importance": 0.08916101604700089
+            },
+            {
+              "source": 192517,
+              "target": 189916,
+              "importance": 0.08884530514478683
+            },
+            {
+              "source": 192555,
+              "target": 189916,
+              "importance": 0.08859211206436157
+            },
+            {
+              "source": 192696,
+              "target": 189916,
+              "importance": 0.08814265578985214
+            },
+            {
+              "source": 190065,
+              "target": 189916,
+              "importance": 0.08808451890945435
+            },
+            {
+              "source": 192297,
+              "target": 189916,
+              "importance": 0.08698905259370804
+            }
+          ]
+        },
+        "summary": "Transaction 75078587 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 7 of 45 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.15.\n- The 2-hop neighbourhood contains 3 further transactions, 0 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #142 (aggregated), #156 (aggregated), #90 (local).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 179187,
+        "tx_id": 106001186,
+        "risk": 0.9929577112197876,
+        "true_label": "illicit",
+        "time_step": 44,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 179183,
+              "tx_id": 105857055,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.01891186274588108,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179186,
+              "tx_id": 105874965,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.9376454949378967,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179187,
+              "tx_id": 106001186,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 44,
+              "risk": 0.9929577112197876,
+              "predicted_class": "illicit",
+              "true_label": "illicit",
+              "is_center": true
+            },
+            {
+              "node_id": 179234,
+              "tx_id": 105603035,
+              "local_index": 3,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 4.858831115228668e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 179244,
+              "tx_id": 32168716,
+              "local_index": 4,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 5.867237685280857e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 179250,
+              "tx_id": 105881147,
+              "local_index": 5,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0015598463360220194,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179279,
+              "tx_id": 106001671,
+              "local_index": 6,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0017588339978829026,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179352,
+              "tx_id": 105888916,
+              "local_index": 7,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.08683247864246368,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179388,
+              "tx_id": 105883533,
+              "local_index": 8,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 1.1796993382162668e-09,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 179638,
+              "tx_id": 106001670,
+              "local_index": 9,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.004552918486297131,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179704,
+              "tx_id": 105436390,
+              "local_index": 10,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 4.501252259814237e-09,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 179716,
+              "tx_id": 79101710,
+              "local_index": 11,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 1.847222996786968e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179734,
+              "tx_id": 105821082,
+              "local_index": 12,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 2.856390324268432e-07,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179745,
+              "tx_id": 105895063,
+              "local_index": 13,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.9690628051757812,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179748,
+              "tx_id": 105610621,
+              "local_index": 14,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.9672543406486511,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179749,
+              "tx_id": 105879136,
+              "local_index": 15,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.31015679240226746,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179754,
+              "tx_id": 106001665,
+              "local_index": 16,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.8151891827583313,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179767,
+              "tx_id": 105844359,
+              "local_index": 17,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 2.719676786000491e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179778,
+              "tx_id": 105882756,
+              "local_index": 18,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0010192396584898233,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179854,
+              "tx_id": 105432250,
+              "local_index": 19,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.1173180490732193,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179877,
+              "tx_id": 106001666,
+              "local_index": 20,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0010867287637665868,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179890,
+              "tx_id": 105873398,
+              "local_index": 21,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 1.7780556618163246e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 179983,
+              "tx_id": 106001214,
+              "local_index": 22,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.017727229744195938,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180071,
+              "tx_id": 105889570,
+              "local_index": 23,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 2.565828616241106e-08,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 180116,
+              "tx_id": 105776971,
+              "local_index": 24,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.002439431380480528,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180153,
+              "tx_id": 105880409,
+              "local_index": 25,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 3.99734744860325e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180183,
+              "tx_id": 105881156,
+              "local_index": 26,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.003294536843895912,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180453,
+              "tx_id": 105881103,
+              "local_index": 27,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 5.0422655476722866e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180454,
+              "tx_id": 105882700,
+              "local_index": 28,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.000601604173425585,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180465,
+              "tx_id": 105847407,
+              "local_index": 29,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.004879623185843229,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 180533,
+              "tx_id": 106001672,
+              "local_index": 30,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.00048203367623500526,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180644,
+              "tx_id": 106001215,
+              "local_index": 31,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.002418194431811571,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180696,
+              "tx_id": 105826996,
+              "local_index": 32,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 3.4517959601743087e-09,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 180778,
+              "tx_id": 105888918,
+              "local_index": 33,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.2016391158103943,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180787,
+              "tx_id": 105875906,
+              "local_index": 34,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.013074285350739956,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 180811,
+              "tx_id": 105588432,
+              "local_index": 35,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 8.972769194315333e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181067,
+              "tx_id": 105888929,
+              "local_index": 36,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.12221992015838623,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181096,
+              "tx_id": 105888917,
+              "local_index": 37,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0015042007435113192,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181391,
+              "tx_id": 105879002,
+              "local_index": 38,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.9792810678482056,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181502,
+              "tx_id": 105857058,
+              "local_index": 39,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.01588425412774086,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181507,
+              "tx_id": 105873700,
+              "local_index": 40,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 5.959242844255641e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181609,
+              "tx_id": 105860601,
+              "local_index": 41,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.014922358095645905,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181718,
+              "tx_id": 105877981,
+              "local_index": 42,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 5.552349102799781e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181838,
+              "tx_id": 106001669,
+              "local_index": 43,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.011060399003326893,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181908,
+              "tx_id": 100879161,
+              "local_index": 44,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.012737272307276726,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181936,
+              "tx_id": 105447996,
+              "local_index": 45,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0020633062813431025,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181952,
+              "tx_id": 105600890,
+              "local_index": 46,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.03996017202734947,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 181989,
+              "tx_id": 105857357,
+              "local_index": 47,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0003016438859049231,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 182065,
+              "tx_id": 106001674,
+              "local_index": 48,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0016121125081554055,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182076,
+              "tx_id": 105879018,
+              "local_index": 49,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0001413876161677763,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182105,
+              "tx_id": 105860380,
+              "local_index": 50,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.000164773766300641,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182274,
+              "tx_id": 105881091,
+              "local_index": 51,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.00044461831566877663,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182303,
+              "tx_id": 105892579,
+              "local_index": 52,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0136356046423316,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182306,
+              "tx_id": 105894065,
+              "local_index": 53,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.024376144632697105,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182585,
+              "tx_id": 105442408,
+              "local_index": 54,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 9.725042673380813e-07,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182623,
+              "tx_id": 105443461,
+              "local_index": 55,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.13371656835079193,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182706,
+              "tx_id": 105887852,
+              "local_index": 56,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.023873556405305862,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182753,
+              "tx_id": 105431421,
+              "local_index": 57,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.00035423212102614343,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182776,
+              "tx_id": 105590783,
+              "local_index": 58,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 0.0249722171574831,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 182795,
+              "tx_id": 105873678,
+              "local_index": 59,
+              "hop": 1,
+              "time_step": 44,
+              "risk": 1.7925918655237183e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 5,
+              "target": 2
+            },
+            {
+              "source": 6,
+              "target": 2
+            },
+            {
+              "source": 7,
+              "target": 2
+            },
+            {
+              "source": 0,
+              "target": 2
+            },
+            {
+              "source": 27,
+              "target": 28
+            },
+            {
+              "source": 16,
+              "target": 2
+            },
+            {
+              "source": 59,
+              "target": 2
+            },
+            {
+              "source": 31,
+              "target": 2
+            },
+            {
+              "source": 35,
+              "target": 2
+            },
+            {
+              "source": 46,
+              "target": 2
+            },
+            {
+              "source": 38,
+              "target": 2
+            },
+            {
+              "source": 19,
+              "target": 2
+            },
+            {
+              "source": 52,
+              "target": 2
+            },
+            {
+              "source": 53,
+              "target": 2
+            },
+            {
+              "source": 23,
+              "target": 2
+            },
+            {
+              "source": 55,
+              "target": 2
+            },
+            {
+              "source": 30,
+              "target": 2
+            },
+            {
+              "source": 48,
+              "target": 2
+            },
+            {
+              "source": 39,
+              "target": 2
+            },
+            {
+              "source": 49,
+              "target": 2
+            },
+            {
+              "source": 51,
+              "target": 2
+            },
+            {
+              "source": 20,
+              "target": 2
+            },
+            {
+              "source": 37,
+              "target": 7
+            },
+            {
+              "source": 50,
+              "target": 2
+            },
+            {
+              "source": 33,
+              "target": 2
+            },
+            {
+              "source": 43,
+              "target": 2
+            },
+            {
+              "source": 34,
+              "target": 2
+            },
+            {
+              "source": 0,
+              "target": 39
+            },
+            {
+              "source": 45,
+              "target": 2
+            },
+            {
+              "source": 25,
+              "target": 2
+            },
+            {
+              "source": 26,
+              "target": 2
+            },
+            {
+              "source": 21,
+              "target": 2
+            },
+            {
+              "source": 13,
+              "target": 2
+            },
+            {
+              "source": 10,
+              "target": 2
+            },
+            {
+              "source": 3,
+              "target": 2
+            },
+            {
+              "source": 54,
+              "target": 2
+            },
+            {
+              "source": 22,
+              "target": 31
+            },
+            {
+              "source": 11,
+              "target": 2
+            },
+            {
+              "source": 22,
+              "target": 2
+            },
+            {
+              "source": 17,
+              "target": 2
+            },
+            {
+              "source": 57,
+              "target": 2
+            },
+            {
+              "source": 56,
+              "target": 2
+            },
+            {
+              "source": 41,
+              "target": 2
+            },
+            {
+              "source": 27,
+              "target": 2
+            },
+            {
+              "source": 58,
+              "target": 2
+            },
+            {
+              "source": 8,
+              "target": 2
+            },
+            {
+              "source": 40,
+              "target": 2
+            },
+            {
+              "source": 5,
+              "target": 26
+            },
+            {
+              "source": 24,
+              "target": 2
+            },
+            {
+              "source": 7,
+              "target": 33
+            },
+            {
+              "source": 44,
+              "target": 2
+            },
+            {
+              "source": 18,
+              "target": 2
+            },
+            {
+              "source": 42,
+              "target": 2
+            },
+            {
+              "source": 28,
+              "target": 2
+            },
+            {
+              "source": 32,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 21
+            },
+            {
+              "source": 36,
+              "target": 2
+            },
+            {
+              "source": 4,
+              "target": 2
+            },
+            {
+              "source": 47,
+              "target": 2
+            },
+            {
+              "source": 29,
+              "target": 2
+            },
+            {
+              "source": 37,
+              "target": 2
+            },
+            {
+              "source": 9,
+              "target": 2
+            },
+            {
+              "source": 12,
+              "target": 2
+            },
+            {
+              "source": 14,
+              "target": 2
+            },
+            {
+              "source": 15,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 60,
+            "n_edges": 66,
+            "n_one_hop": 59,
+            "n_one_hop_high_risk": 5,
+            "n_two_hop": 0,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.10003938643081518,
+            "mean_neighbourhood_risk": 0.10003938643081518,
+            "n_known_illicit_neighbours": 0,
+            "truncated": true
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 90,
+              "block": "local",
+              "importance": 44.00379943847656,
+              "relative_importance": 0.01720365881919861
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 32.033721923828125,
+              "relative_importance": 0.012523855082690716
+            },
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 32.011966705322266,
+              "relative_importance": 0.012515349313616753
+            },
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 26.533061981201172,
+              "relative_importance": 0.01037332508713007
+            },
+            {
+              "feature_index": 163,
+              "block": "aggregated",
+              "importance": 24.097373962402344,
+              "relative_importance": 0.009421072900295258
+            },
+            {
+              "feature_index": 114,
+              "block": "aggregated",
+              "importance": 23.735902786254883,
+              "relative_importance": 0.009279752150177956
+            },
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 23.475479125976562,
+              "relative_importance": 0.009177937172353268
+            },
+            {
+              "feature_index": 149,
+              "block": "aggregated",
+              "importance": 22.891069412231445,
+              "relative_importance": 0.008949457667768002
+            },
+            {
+              "feature_index": 91,
+              "block": "local",
+              "importance": 22.543109893798828,
+              "relative_importance": 0.008813420310616493
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 21.60296058654785,
+              "relative_importance": 0.00844586081802845
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 179150,
+              "target": 180153,
+              "importance": 0.0969092920422554
+            },
+            {
+              "source": 181478,
+              "target": 179716,
+              "importance": 0.09642698615789413
+            },
+            {
+              "source": 179183,
+              "target": 181502,
+              "importance": 0.09632007032632828
+            },
+            {
+              "source": 183698,
+              "target": 180465,
+              "importance": 0.09628897905349731
+            },
+            {
+              "source": 179749,
+              "target": 179187,
+              "importance": 0.0961616113781929
+            },
+            {
+              "source": 179845,
+              "target": 179767,
+              "importance": 0.09607939422130585
+            },
+            {
+              "source": 183891,
+              "target": 180453,
+              "importance": 0.0960666835308075
+            },
+            {
+              "source": 181096,
+              "target": 179352,
+              "importance": 0.09598510712385178
+            },
+            {
+              "source": 182775,
+              "target": 182776,
+              "importance": 0.09596724063158035
+            },
+            {
+              "source": 179716,
+              "target": 179890,
+              "importance": 0.09595569968223572
+            }
+          ]
+        },
+        "summary": "Transaction 106001186 has an estimated illicit probability of 0.99 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 5 of 59 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.10.\n\nModel attribution:\n- Strongest contributing feature indices: #90 (local), #138 (aggregated), #136 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only.\n\nNote: the neighbourhood was truncated for display."
+      },
+      {
+        "node_index": 201532,
+        "tx_id": 190135471,
+        "risk": 0.8672056794166565,
+        "true_label": "illicit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 201341,
+              "tx_id": 1061125,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 5.286053780567852e-14,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201345,
+              "tx_id": 158310646,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 1.2056507701918573e-11,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201531,
+              "tx_id": 171746189,
+              "local_index": 2,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.001267538988031447,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 201532,
+              "tx_id": 190135471,
+              "local_index": 3,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.8672056794166565,
+              "predicted_class": "illicit",
+              "true_label": "illicit",
+              "is_center": true
+            },
+            {
+              "node_id": 201734,
+              "tx_id": 157638198,
+              "local_index": 4,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 1.4870539466471655e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 201778,
+              "tx_id": 158724567,
+              "local_index": 5,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 1.6933812730712816e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 201813,
+              "tx_id": 157867980,
+              "local_index": 6,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 1.2831160016869153e-13,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201825,
+              "tx_id": 124241011,
+              "local_index": 7,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 8.208566645688271e-16,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201839,
+              "tx_id": 158311519,
+              "local_index": 8,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.000661789788864553,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 201955,
+              "tx_id": 188659085,
+              "local_index": 9,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.006716451607644558,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 201966,
+              "tx_id": 162893680,
+              "local_index": 10,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.005487367045134306,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 201986,
+              "tx_id": 194011547,
+              "local_index": 11,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.5664846897125244,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202051,
+              "tx_id": 194079659,
+              "local_index": 12,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.001009798957966268,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202105,
+              "tx_id": 194078964,
+              "local_index": 13,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.008770635351538658,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202271,
+              "tx_id": 158349653,
+              "local_index": 14,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 3.650821511769209e-08,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 202351,
+              "tx_id": 157610517,
+              "local_index": 15,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.012669547460973263,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202365,
+              "tx_id": 158386952,
+              "local_index": 16,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.0010157136712223291,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202460,
+              "tx_id": 171596143,
+              "local_index": 17,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.01639372482895851,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202788,
+              "tx_id": 171748320,
+              "local_index": 18,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 1.884775520011317e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 202912,
+              "tx_id": 158312743,
+              "local_index": 19,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 4.03569856644026e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 203315,
+              "tx_id": 194074405,
+              "local_index": 20,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 8.200489901355468e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 203330,
+              "tx_id": 188679803,
+              "local_index": 21,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.00032235842081718147,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 203446,
+              "tx_id": 194024172,
+              "local_index": 22,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.2266780287027359,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 203555,
+              "tx_id": 194010390,
+              "local_index": 23,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.0033019515685737133,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 203596,
+              "tx_id": 158325030,
+              "local_index": 24,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.01242297887802124,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 203661,
+              "tx_id": 193977493,
+              "local_index": 25,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.5064864754676819,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 203748,
+              "tx_id": 164811301,
+              "local_index": 26,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 1.3937267794972286e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 2,
+              "target": 3
+            },
+            {
+              "source": 17,
+              "target": 3
+            },
+            {
+              "source": 8,
+              "target": 3
+            },
+            {
+              "source": 5,
+              "target": 3
+            },
+            {
+              "source": 9,
+              "target": 3
+            },
+            {
+              "source": 12,
+              "target": 3
+            },
+            {
+              "source": 10,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 3
+            },
+            {
+              "source": 21,
+              "target": 3
+            },
+            {
+              "source": 18,
+              "target": 3
+            },
+            {
+              "source": 7,
+              "target": 3
+            },
+            {
+              "source": 26,
+              "target": 3
+            },
+            {
+              "source": 0,
+              "target": 3
+            },
+            {
+              "source": 13,
+              "target": 3
+            },
+            {
+              "source": 20,
+              "target": 3
+            },
+            {
+              "source": 14,
+              "target": 3
+            },
+            {
+              "source": 1,
+              "target": 3
+            },
+            {
+              "source": 19,
+              "target": 3
+            },
+            {
+              "source": 25,
+              "target": 3
+            },
+            {
+              "source": 15,
+              "target": 3
+            },
+            {
+              "source": 16,
+              "target": 3
+            },
+            {
+              "source": 23,
+              "target": 3
+            },
+            {
+              "source": 4,
+              "target": 3
+            },
+            {
+              "source": 24,
+              "target": 3
+            },
+            {
+              "source": 6,
+              "target": 3
+            },
+            {
+              "source": 22,
+              "target": 3
+            }
+          ],
+          "statistics": {
+            "n_nodes": 27,
+            "n_edges": 26,
+            "n_one_hop": 25,
+            "n_one_hop_high_risk": 0,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.05457054759282962,
+            "mean_neighbourhood_risk": 0.05268273295637981,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 90,
+              "block": "local",
+              "importance": 15.33689022064209,
+              "relative_importance": 0.017020942643284798
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 13.40809440612793,
+              "relative_importance": 0.01488035824149847
+            },
+            {
+              "feature_index": 114,
+              "block": "aggregated",
+              "importance": 10.75507926940918,
+              "relative_importance": 0.01193603128194809
+            },
+            {
+              "feature_index": 159,
+              "block": "aggregated",
+              "importance": 10.511226654052734,
+              "relative_importance": 0.011665401980280876
+            },
+            {
+              "feature_index": 2,
+              "block": "local",
+              "importance": 10.441454887390137,
+              "relative_importance": 0.011587969027459621
+            },
+            {
+              "feature_index": 111,
+              "block": "aggregated",
+              "importance": 10.069543838500977,
+              "relative_importance": 0.01117522083222866
+            },
+            {
+              "feature_index": 88,
+              "block": "local",
+              "importance": 10.00828742980957,
+              "relative_importance": 0.011107238009572029
+            },
+            {
+              "feature_index": 147,
+              "block": "aggregated",
+              "importance": 9.756021499633789,
+              "relative_importance": 0.010827272199094296
+            },
+            {
+              "feature_index": 149,
+              "block": "aggregated",
+              "importance": 9.732660293579102,
+              "relative_importance": 0.01080134604126215
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 9.717857360839844,
+              "relative_importance": 0.010784917511045933
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 203315,
+              "target": 201532,
+              "importance": 0.9320760369300842
+            },
+            {
+              "source": 203446,
+              "target": 201532,
+              "importance": 0.9318969249725342
+            },
+            {
+              "source": 203748,
+              "target": 201532,
+              "importance": 0.9317802786827087
+            },
+            {
+              "source": 203661,
+              "target": 201532,
+              "importance": 0.9316194653511047
+            },
+            {
+              "source": 201778,
+              "target": 201532,
+              "importance": 0.9312814474105835
+            },
+            {
+              "source": 203555,
+              "target": 201532,
+              "importance": 0.9312131404876709
+            },
+            {
+              "source": 202105,
+              "target": 201532,
+              "importance": 0.9306084513664246
+            },
+            {
+              "source": 202271,
+              "target": 201532,
+              "importance": 0.9304476380348206
+            },
+            {
+              "source": 201986,
+              "target": 201532,
+              "importance": 0.9298220276832581
+            },
+            {
+              "source": 201955,
+              "target": 201532,
+              "importance": 0.9294783473014832
+            }
+          ]
+        },
+        "summary": "Transaction 190135471 has an estimated illicit probability of 0.87 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 0 of 25 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.05.\n- The 2-hop neighbourhood contains 1 further transactions, 0 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #90 (local), #138 (aggregated), #114 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 195921,
+        "tx_id": 218400096,
+        "risk": 0.06901037693023682,
+        "true_label": "illicit",
+        "time_step": 47,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 195920,
+              "tx_id": 218091577,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.004608094226568937,
+              "predicted_class": "licit",
+              "true_label": "illicit",
+              "is_center": false
+            },
+            {
+              "node_id": 195921,
+              "tx_id": 218400096,
+              "local_index": 1,
+              "hop": 0,
+              "time_step": 47,
+              "risk": 0.06901037693023682,
+              "predicted_class": "licit",
+              "true_label": "illicit",
+              "is_center": true
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 1
+            }
+          ],
+          "statistics": {
+            "n_nodes": 2,
+            "n_edges": 1,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 0,
+            "n_two_hop": 0,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.004608094226568937,
+            "mean_neighbourhood_risk": 0.004608094226568937,
+            "n_known_illicit_neighbours": 1,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 1.1667141914367676,
+              "relative_importance": 0.017754074186086655
+            },
+            {
+              "feature_index": 149,
+              "block": "aggregated",
+              "importance": 1.036005973815918,
+              "relative_importance": 0.01576506718993187
+            },
+            {
+              "feature_index": 102,
+              "block": "aggregated",
+              "importance": 0.9378266334533691,
+              "relative_importance": 0.014271056279540062
+            },
+            {
+              "feature_index": 100,
+              "block": "aggregated",
+              "importance": 0.8542349338531494,
+              "relative_importance": 0.012999027967453003
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 0.8030620217323303,
+              "relative_importance": 0.012220321223139763
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 0.7742656469345093,
+              "relative_importance": 0.011782122775912285
+            },
+            {
+              "feature_index": 148,
+              "block": "aggregated",
+              "importance": 0.7396678924560547,
+              "relative_importance": 0.011255643330514431
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 0.7346302270889282,
+              "relative_importance": 0.011178984306752682
+            },
+            {
+              "feature_index": 133,
+              "block": "aggregated",
+              "importance": 0.7288528680801392,
+              "relative_importance": 0.01109106931835413
+            },
+            {
+              "feature_index": 99,
+              "block": "aggregated",
+              "importance": 0.7020132541656494,
+              "relative_importance": 0.010682646185159683
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 195920,
+              "target": 195921,
+              "importance": 0.07290589809417725
+            }
+          ]
+        },
+        "summary": "Transaction 218400096 has an estimated illicit probability of 0.07 (LOW RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 0 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.00.\n- 1 neighbour(s) carry a ground-truth illicit label in the dataset.\n\nModel attribution:\n- Strongest contributing feature indices: #136 (aggregated), #149 (aggregated), #102 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 178922,
+        "tx_id": 94337633,
+        "risk": 0.04932807385921478,
+        "true_label": "illicit",
+        "time_step": 43,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 178922,
+              "tx_id": 94337633,
+              "local_index": 0,
+              "hop": 0,
+              "time_step": 43,
+              "risk": 0.04932807385921478,
+              "predicted_class": "licit",
+              "true_label": "illicit",
+              "is_center": true
+            }
+          ],
+          "edges": [],
+          "statistics": {
+            "n_nodes": 1,
+            "n_edges": 0,
+            "n_one_hop": 0,
+            "n_one_hop_high_risk": 0,
+            "n_two_hop": 0,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": null,
+            "mean_neighbourhood_risk": null,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 100,
+              "block": "aggregated",
+              "importance": 0.6022887825965881,
+              "relative_importance": 0.016400232911109924
+            },
+            {
+              "feature_index": 149,
+              "block": "aggregated",
+              "importance": 0.5968740582466125,
+              "relative_importance": 0.01625279150903225
+            },
+            {
+              "feature_index": 102,
+              "block": "aggregated",
+              "importance": 0.5912740230560303,
+              "relative_importance": 0.01610030233860016
+            },
+            {
+              "feature_index": 91,
+              "block": "local",
+              "importance": 0.5822451710700989,
+              "relative_importance": 0.015854448080062866
+            },
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 0.5789603590965271,
+              "relative_importance": 0.015765003859996796
+            },
+            {
+              "feature_index": 62,
+              "block": "local",
+              "importance": 0.5749677419662476,
+              "relative_importance": 0.015656284987926483
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 0.5408040881156921,
+              "relative_importance": 0.014726013876497746
+            },
+            {
+              "feature_index": 61,
+              "block": "local",
+              "importance": 0.536858320236206,
+              "relative_importance": 0.01461857184767723
+            },
+            {
+              "feature_index": 148,
+              "block": "aggregated",
+              "importance": 0.5178484916687012,
+              "relative_importance": 0.0141009371727705
+            },
+            {
+              "feature_index": 19,
+              "block": "local",
+              "importance": 0.517041027545929,
+              "relative_importance": 0.014078949578106403
+            }
+          ],
+          "top_edges": []
+        },
+        "summary": "Transaction 94337633 has an estimated illicit probability of 0.05 (LOW RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- This transaction has no recorded neighbours in the dataset (isolated node).\n\nModel attribution:\n- Strongest contributing feature indices: #100 (aggregated), #149 (aggregated), #102 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      }
+    ],
+    "highest_risk_true_licit_false_positives": [
+      {
+        "node_index": 194140,
+        "tx_id": 219551547,
+        "risk": 1.0,
+        "true_label": "licit",
+        "time_step": 47,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 194109,
+              "tx_id": 218069638,
+              "local_index": 0,
+              "hop": 2,
+              "time_step": 47,
+              "risk": 1.9423998310230672e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 194139,
+              "tx_id": 218070358,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 1.3929768556408817e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 194140,
+              "tx_id": 219551547,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 47,
+              "risk": 1.0,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            },
+            {
+              "node_id": 194856,
+              "tx_id": 218093890,
+              "local_index": 3,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.0016543257515877485,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 195297,
+              "tx_id": 4343167,
+              "local_index": 4,
+              "hop": 2,
+              "time_step": 47,
+              "risk": 2.9416944016702473e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 195516,
+              "tx_id": 218069790,
+              "local_index": 5,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 1.8307082427782007e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 196195,
+              "tx_id": 218081001,
+              "local_index": 6,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 3.09038183932131e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 197013,
+              "tx_id": 218069903,
+              "local_index": 7,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 2.1750972791778622e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 197161,
+              "tx_id": 218050775,
+              "local_index": 8,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.00031368734198622406,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 197524,
+              "tx_id": 218076455,
+              "local_index": 9,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.0004097162454854697,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 197605,
+              "tx_id": 22538030,
+              "local_index": 10,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 6.607747491216287e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 198004,
+              "tx_id": 218073464,
+              "local_index": 11,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 9.3933726020623e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 198345,
+              "tx_id": 218057794,
+              "local_index": 12,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.8950525522232056,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 5
+            },
+            {
+              "source": 12,
+              "target": 2
+            },
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 5,
+              "target": 2
+            },
+            {
+              "source": 9,
+              "target": 2
+            },
+            {
+              "source": 3,
+              "target": 2
+            },
+            {
+              "source": 4,
+              "target": 7
+            },
+            {
+              "source": 7,
+              "target": 2
+            },
+            {
+              "source": 6,
+              "target": 2
+            },
+            {
+              "source": 10,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 2
+            },
+            {
+              "source": 8,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 13,
+            "n_edges": 12,
+            "n_one_hop": 10,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 2,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.08975956918546135,
+            "mean_neighbourhood_risk": 0.0748037110664117,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 1,
+              "block": "local",
+              "importance": 2.108720064163208,
+              "relative_importance": 0.006846774369478226
+            },
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 2.105746030807495,
+              "relative_importance": 0.006837118417024612
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 1.9616725444793701,
+              "relative_importance": 0.006369328126311302
+            },
+            {
+              "feature_index": 19,
+              "block": "local",
+              "importance": 1.9600489139556885,
+              "relative_importance": 0.006364056374877691
+            },
+            {
+              "feature_index": 81,
+              "block": "local",
+              "importance": 1.9399731159210205,
+              "relative_importance": 0.006298872176557779
+            },
+            {
+              "feature_index": 112,
+              "block": "aggregated",
+              "importance": 1.9320770502090454,
+              "relative_importance": 0.006273234728723764
+            },
+            {
+              "feature_index": 126,
+              "block": "aggregated",
+              "importance": 1.92292058467865,
+              "relative_importance": 0.006243504583835602
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.9181265830993652,
+              "relative_importance": 0.006227939389646053
+            },
+            {
+              "feature_index": 94,
+              "block": "aggregated",
+              "importance": 1.9172319173812866,
+              "relative_importance": 0.00622503412887454
+            },
+            {
+              "feature_index": 18,
+              "block": "local",
+              "importance": 1.9154785871505737,
+              "relative_importance": 0.006219341419637203
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 198004,
+              "target": 194140,
+              "importance": 0.07507630437612534
+            },
+            {
+              "source": 196195,
+              "target": 194140,
+              "importance": 0.07507139444351196
+            },
+            {
+              "source": 197013,
+              "target": 194140,
+              "importance": 0.07506933808326721
+            },
+            {
+              "source": 197605,
+              "target": 194140,
+              "importance": 0.07506892085075378
+            },
+            {
+              "source": 195516,
+              "target": 194140,
+              "importance": 0.0750681683421135
+            },
+            {
+              "source": 194856,
+              "target": 194140,
+              "importance": 0.07506656646728516
+            },
+            {
+              "source": 194139,
+              "target": 194140,
+              "importance": 0.07506562024354935
+            },
+            {
+              "source": 197524,
+              "target": 194140,
+              "importance": 0.07506437599658966
+            },
+            {
+              "source": 197161,
+              "target": 194140,
+              "importance": 0.07505383342504501
+            },
+            {
+              "source": 195297,
+              "target": 197013,
+              "importance": 0.07505005598068237
+            }
+          ]
+        },
+        "summary": "Transaction 219551547 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 10 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.09.\n- The 2-hop neighbourhood contains 2 further transactions, 0 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #1 (local), #136 (aggregated), #135 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 201635,
+        "tx_id": 177602822,
+        "risk": 0.9999105930328369,
+        "true_label": "licit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 201634,
+              "tx_id": 161419973,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.9540165066719055,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201635,
+              "tx_id": 177602822,
+              "local_index": 1,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.9999105930328369,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            },
+            {
+              "node_id": 202646,
+              "tx_id": 189778396,
+              "local_index": 2,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.9417839646339417,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 1
+            },
+            {
+              "source": 2,
+              "target": 0
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.9540165066719055,
+            "mean_neighbourhood_risk": 0.9479002356529236,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 1.3706506490707397,
+              "relative_importance": 0.01209554634988308
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.3706023693084717,
+              "relative_importance": 0.01209512073546648
+            },
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 1.335159420967102,
+              "relative_importance": 0.011782348155975342
+            },
+            {
+              "feature_index": 86,
+              "block": "local",
+              "importance": 1.3256213665008545,
+              "relative_importance": 0.011698178015649319
+            },
+            {
+              "feature_index": 73,
+              "block": "local",
+              "importance": 1.3107889890670776,
+              "relative_importance": 0.011567287147045135
+            },
+            {
+              "feature_index": 85,
+              "block": "local",
+              "importance": 1.2438560724258423,
+              "relative_importance": 0.010976625606417656
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 1.2351652383804321,
+              "relative_importance": 0.010899932123720646
+            },
+            {
+              "feature_index": 100,
+              "block": "aggregated",
+              "importance": 1.2327932119369507,
+              "relative_importance": 0.010878999717533588
+            },
+            {
+              "feature_index": 111,
+              "block": "aggregated",
+              "importance": 1.2274638414382935,
+              "relative_importance": 0.010831969790160656
+            },
+            {
+              "feature_index": 74,
+              "block": "local",
+              "importance": 1.2183126211166382,
+              "relative_importance": 0.010751212947070599
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 202646,
+              "target": 201634,
+              "importance": 0.9257197976112366
+            },
+            {
+              "source": 201634,
+              "target": 201635,
+              "importance": 0.8759721517562866
+            }
+          ]
+        },
+        "summary": "Transaction 177602822 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.95.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #142 (aggregated), #138 (aggregated), #157 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 202654,
+        "tx_id": 159446405,
+        "risk": 0.9999032020568848,
+        "true_label": "licit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 201634,
+              "tx_id": 161419973,
+              "local_index": 0,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.9540165066719055,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201635,
+              "tx_id": 177602822,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.9999105930328369,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 202654,
+              "tx_id": 159446405,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.9999032020568848,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 1
+            },
+            {
+              "source": 1,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.9999105930328369,
+            "mean_neighbourhood_risk": 0.9769635498523712,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 86,
+              "block": "local",
+              "importance": 1.6150683164596558,
+              "relative_importance": 0.012057704851031303
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.5783758163452148,
+              "relative_importance": 0.01178376842290163
+            },
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 1.5642521381378174,
+              "relative_importance": 0.011678324081003666
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 1.5437452793121338,
+              "relative_importance": 0.011525224894285202
+            },
+            {
+              "feature_index": 85,
+              "block": "local",
+              "importance": 1.5289058685302734,
+              "relative_importance": 0.011414437554776669
+            },
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 1.45245361328125,
+              "relative_importance": 0.010843663476407528
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 1.4445157051086426,
+              "relative_importance": 0.010784401558339596
+            },
+            {
+              "feature_index": 99,
+              "block": "aggregated",
+              "importance": 1.4403882026672363,
+              "relative_importance": 0.010753585956990719
+            },
+            {
+              "feature_index": 134,
+              "block": "aggregated",
+              "importance": 1.43931245803833,
+              "relative_importance": 0.01074555516242981
+            },
+            {
+              "feature_index": 111,
+              "block": "aggregated",
+              "importance": 1.4322633743286133,
+              "relative_importance": 0.010692927986383438
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 201634,
+              "target": 201635,
+              "importance": 0.9097585678100586
+            },
+            {
+              "source": 201635,
+              "target": 202654,
+              "importance": 0.7425361275672913
+            }
+          ]
+        },
+        "summary": "Transaction 159446405 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 1.00.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #86 (local), #138 (aggregated), #157 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 203090,
+        "tx_id": 194027152,
+        "risk": 0.9997523427009583,
+        "true_label": "licit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 202180,
+              "tx_id": 194027144,
+              "local_index": 0,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.9948939085006714,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 202181,
+              "tx_id": 89749980,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.936418354511261,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 203090,
+              "tx_id": 194027152,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.9997523427009583,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            }
+          ],
+          "edges": [
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 0,
+              "target": 1
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.936418354511261,
+            "mean_neighbourhood_risk": 0.9656561315059662,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.5015711784362793,
+              "relative_importance": 0.013222101144492626
+            },
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 1.4198265075683594,
+              "relative_importance": 0.012502297759056091
+            },
+            {
+              "feature_index": 147,
+              "block": "aggregated",
+              "importance": 1.3985717296600342,
+              "relative_importance": 0.01231513824313879
+            },
+            {
+              "feature_index": 86,
+              "block": "local",
+              "importance": 1.3804258108139038,
+              "relative_importance": 0.012155354022979736
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 1.3575329780578613,
+              "relative_importance": 0.011953771114349365
+            },
+            {
+              "feature_index": 85,
+              "block": "local",
+              "importance": 1.3499274253845215,
+              "relative_importance": 0.01188680063933134
+            },
+            {
+              "feature_index": 2,
+              "block": "local",
+              "importance": 1.3297345638275146,
+              "relative_importance": 0.011708991602063179
+            },
+            {
+              "feature_index": 91,
+              "block": "local",
+              "importance": 1.3099737167358398,
+              "relative_importance": 0.011534987948834896
+            },
+            {
+              "feature_index": 73,
+              "block": "local",
+              "importance": 1.306513786315918,
+              "relative_importance": 0.0115045215934515
+            },
+            {
+              "feature_index": 111,
+              "block": "aggregated",
+              "importance": 1.2970430850982666,
+              "relative_importance": 0.011421127244830132
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 202180,
+              "target": 202181,
+              "importance": 0.9244771003723145
+            },
+            {
+              "source": 202181,
+              "target": 203090,
+              "importance": 0.8708860874176025
+            }
+          ]
+        },
+        "summary": "Transaction 194027152 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.94.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #138 (aggregated), #157 (aggregated), #147 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 176141,
+        "tx_id": 94580503,
+        "risk": 0.9996210336685181,
+        "true_label": "licit",
+        "time_step": 43,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 176141,
+              "tx_id": 94580503,
+              "local_index": 0,
+              "hop": 0,
+              "time_step": 43,
+              "risk": 0.9996210336685181,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            },
+            {
+              "node_id": 177143,
+              "tx_id": 94270524,
+              "local_index": 1,
+              "hop": 2,
+              "time_step": 43,
+              "risk": 0.9464607238769531,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 177809,
+              "tx_id": 94270318,
+              "local_index": 2,
+              "hop": 1,
+              "time_step": 43,
+              "risk": 0.7619225382804871,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 2,
+              "target": 0
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.7619225382804871,
+            "mean_neighbourhood_risk": 0.8541916310787201,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 114,
+              "block": "aggregated",
+              "importance": 1.4441356658935547,
+              "relative_importance": 0.01293619628995657
+            },
+            {
+              "feature_index": 111,
+              "block": "aggregated",
+              "importance": 1.4429373741149902,
+              "relative_importance": 0.012925462797284126
+            },
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 1.3372290134429932,
+              "relative_importance": 0.011978553608059883
+            },
+            {
+              "feature_index": 105,
+              "block": "aggregated",
+              "importance": 1.2357503175735474,
+              "relative_importance": 0.011069534346461296
+            },
+            {
+              "feature_index": 140,
+              "block": "aggregated",
+              "importance": 1.2047197818756104,
+              "relative_importance": 0.010791569948196411
+            },
+            {
+              "feature_index": 52,
+              "block": "local",
+              "importance": 1.187058448791504,
+              "relative_importance": 0.01063336431980133
+            },
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 1.183448314666748,
+              "relative_importance": 0.010601026006042957
+            },
+            {
+              "feature_index": 90,
+              "block": "local",
+              "importance": 1.1744561195373535,
+              "relative_importance": 0.010520475916564465
+            },
+            {
+              "feature_index": 79,
+              "block": "local",
+              "importance": 1.1524486541748047,
+              "relative_importance": 0.010323339141905308
+            },
+            {
+              "feature_index": 91,
+              "block": "local",
+              "importance": 1.1365220546722412,
+              "relative_importance": 0.010180672630667686
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 177143,
+              "target": 177809,
+              "importance": 0.9229606986045837
+            },
+            {
+              "source": 177809,
+              "target": 176141,
+              "importance": 0.8899328112602234
+            }
+          ]
+        },
+        "summary": "Transaction 94580503 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.76.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #114 (aggregated), #111 (aggregated), #157 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      }
+    ],
+    "top_ranked_alerts": [
+      {
+        "node_index": 194140,
+        "tx_id": 219551547,
+        "risk": 1.0,
+        "true_label": "licit",
+        "time_step": 47,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 194109,
+              "tx_id": 218069638,
+              "local_index": 0,
+              "hop": 2,
+              "time_step": 47,
+              "risk": 1.9423998310230672e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 194139,
+              "tx_id": 218070358,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 1.3929768556408817e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 194140,
+              "tx_id": 219551547,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 47,
+              "risk": 1.0,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            },
+            {
+              "node_id": 194856,
+              "tx_id": 218093890,
+              "local_index": 3,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.0016543257515877485,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 195297,
+              "tx_id": 4343167,
+              "local_index": 4,
+              "hop": 2,
+              "time_step": 47,
+              "risk": 2.9416944016702473e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 195516,
+              "tx_id": 218069790,
+              "local_index": 5,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 1.8307082427782007e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 196195,
+              "tx_id": 218081001,
+              "local_index": 6,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 3.09038183932131e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 197013,
+              "tx_id": 218069903,
+              "local_index": 7,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 2.1750972791778622e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 197161,
+              "tx_id": 218050775,
+              "local_index": 8,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.00031368734198622406,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 197524,
+              "tx_id": 218076455,
+              "local_index": 9,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.0004097162454854697,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 197605,
+              "tx_id": 22538030,
+              "local_index": 10,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 6.607747491216287e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 198004,
+              "tx_id": 218073464,
+              "local_index": 11,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 9.3933726020623e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 198345,
+              "tx_id": 218057794,
+              "local_index": 12,
+              "hop": 1,
+              "time_step": 47,
+              "risk": 0.8950525522232056,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 5
+            },
+            {
+              "source": 12,
+              "target": 2
+            },
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 5,
+              "target": 2
+            },
+            {
+              "source": 9,
+              "target": 2
+            },
+            {
+              "source": 3,
+              "target": 2
+            },
+            {
+              "source": 4,
+              "target": 7
+            },
+            {
+              "source": 7,
+              "target": 2
+            },
+            {
+              "source": 6,
+              "target": 2
+            },
+            {
+              "source": 10,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 2
+            },
+            {
+              "source": 8,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 13,
+            "n_edges": 12,
+            "n_one_hop": 10,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 2,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.08975956918546135,
+            "mean_neighbourhood_risk": 0.0748037110664117,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 2.222452402114868,
+              "relative_importance": 0.00726050790399313
+            },
+            {
+              "feature_index": 1,
+              "block": "local",
+              "importance": 1.997451663017273,
+              "relative_importance": 0.006525455508381128
+            },
+            {
+              "feature_index": 22,
+              "block": "local",
+              "importance": 1.935462474822998,
+              "relative_importance": 0.006322943605482578
+            },
+            {
+              "feature_index": 7,
+              "block": "local",
+              "importance": 1.9200445413589478,
+              "relative_importance": 0.006272574886679649
+            },
+            {
+              "feature_index": 120,
+              "block": "aggregated",
+              "importance": 1.9163908958435059,
+              "relative_importance": 0.00626063859090209
+            },
+            {
+              "feature_index": 25,
+              "block": "local",
+              "importance": 1.9153938293457031,
+              "relative_importance": 0.0062573812901973724
+            },
+            {
+              "feature_index": 15,
+              "block": "local",
+              "importance": 1.9148433208465576,
+              "relative_importance": 0.00625558290630579
+            },
+            {
+              "feature_index": 88,
+              "block": "local",
+              "importance": 1.9142582416534424,
+              "relative_importance": 0.006253671366721392
+            },
+            {
+              "feature_index": 137,
+              "block": "aggregated",
+              "importance": 1.9119068384170532,
+              "relative_importance": 0.006245989818125963
+            },
+            {
+              "feature_index": 131,
+              "block": "aggregated",
+              "importance": 1.9115594625473022,
+              "relative_importance": 0.006244855001568794
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 196195,
+              "target": 194140,
+              "importance": 0.07507681101560593
+            },
+            {
+              "source": 194139,
+              "target": 194140,
+              "importance": 0.07507400959730148
+            },
+            {
+              "source": 194856,
+              "target": 194140,
+              "importance": 0.07507262378931046
+            },
+            {
+              "source": 197524,
+              "target": 194140,
+              "importance": 0.07507238537073135
+            },
+            {
+              "source": 198004,
+              "target": 194140,
+              "importance": 0.07507184147834778
+            },
+            {
+              "source": 195516,
+              "target": 194140,
+              "importance": 0.07507064938545227
+            },
+            {
+              "source": 197013,
+              "target": 194140,
+              "importance": 0.07506803423166275
+            },
+            {
+              "source": 194109,
+              "target": 195516,
+              "importance": 0.07506398856639862
+            },
+            {
+              "source": 197605,
+              "target": 194140,
+              "importance": 0.07505979388952255
+            },
+            {
+              "source": 198345,
+              "target": 194140,
+              "importance": 0.07505032420158386
+            }
+          ]
+        },
+        "summary": "Transaction 219551547 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 10 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.09.\n- The 2-hop neighbourhood contains 2 further transactions, 0 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #136 (aggregated), #1 (local), #22 (local).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 189916,
+        "tx_id": 75078587,
+        "risk": 0.9999595880508423,
+        "true_label": "illicit",
+        "time_step": 46,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 189725,
+              "tx_id": 195422142,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.7623351595830172e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 189915,
+              "tx_id": 16729638,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 7.2455418401173866e-12,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 189916,
+              "tx_id": 75078587,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 46,
+              "risk": 0.9999595880508423,
+              "predicted_class": "illicit",
+              "true_label": "illicit",
+              "is_center": true
+            },
+            {
+              "node_id": 189932,
+              "tx_id": 3641234,
+              "local_index": 3,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.0764249694660286e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 189933,
+              "tx_id": 15629510,
+              "local_index": 4,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.83740023664103e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190065,
+              "tx_id": 14112275,
+              "local_index": 5,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.389452164435312e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190066,
+              "tx_id": 194348508,
+              "local_index": 6,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.0005090865888632834,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190183,
+              "tx_id": 7877502,
+              "local_index": 7,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 6.29308549715546e-10,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190272,
+              "tx_id": 196102697,
+              "local_index": 8,
+              "hop": 2,
+              "time_step": 46,
+              "risk": 0.07555284351110458,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190273,
+              "tx_id": 195422174,
+              "local_index": 9,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.0126237359363586e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190408,
+              "tx_id": 195421954,
+              "local_index": 10,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 5.488629176397808e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190415,
+              "tx_id": 66548181,
+              "local_index": 11,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.37243057199521e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190416,
+              "tx_id": 66548237,
+              "local_index": 12,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.0706501285540071e-07,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190439,
+              "tx_id": 194377859,
+              "local_index": 13,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 6.142070407832989e-09,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190441,
+              "tx_id": 194344837,
+              "local_index": 14,
+              "hop": 2,
+              "time_step": 46,
+              "risk": 0.003360038623213768,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190559,
+              "tx_id": 1637503,
+              "local_index": 15,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.292737722424775e-10,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190628,
+              "tx_id": 31409359,
+              "local_index": 16,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.2179207295459626e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 190695,
+              "tx_id": 195422081,
+              "local_index": 17,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.4164267668093089e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 190720,
+              "tx_id": 79590639,
+              "local_index": 18,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 6.615192887693411e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191102,
+              "tx_id": 194346751,
+              "local_index": 19,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.8588669920281973e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191141,
+              "tx_id": 195422182,
+              "local_index": 20,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 3.9950529753696173e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191147,
+              "tx_id": 195422191,
+              "local_index": 21,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9697501063346863,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191355,
+              "tx_id": 194344840,
+              "local_index": 22,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 7.247667326737428e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191496,
+              "tx_id": 194344843,
+              "local_index": 23,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.8084871317446414e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191531,
+              "tx_id": 29454726,
+              "local_index": 24,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.3593982467090026e-14,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 191604,
+              "tx_id": 195422155,
+              "local_index": 25,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.430010135867633e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191671,
+              "tx_id": 81543749,
+              "local_index": 26,
+              "hop": 2,
+              "time_step": 46,
+              "risk": 0.12370869517326355,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191747,
+              "tx_id": 11306533,
+              "local_index": 27,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.047878311373097e-08,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191859,
+              "tx_id": 32998848,
+              "local_index": 28,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 5.038310046945327e-12,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 191872,
+              "tx_id": 195422186,
+              "local_index": 29,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 3.0255143883550772e-06,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191891,
+              "tx_id": 81543747,
+              "local_index": 30,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.00012964196503162384,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 191980,
+              "tx_id": 66536378,
+              "local_index": 31,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9965375661849976,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192031,
+              "tx_id": 66576074,
+              "local_index": 32,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.2958667866769247e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192078,
+              "tx_id": 66477988,
+              "local_index": 33,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 4.537994755082764e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192297,
+              "tx_id": 195422283,
+              "local_index": 34,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.8076250600861385e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192354,
+              "tx_id": 195422285,
+              "local_index": 35,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.7353739167447202e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192443,
+              "tx_id": 66474360,
+              "local_index": 36,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.3123753888066858e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192473,
+              "tx_id": 66488442,
+              "local_index": 37,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.411265995760914e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192517,
+              "tx_id": 195422176,
+              "local_index": 38,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9683067798614502,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192555,
+              "tx_id": 194379293,
+              "local_index": 39,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9684475064277649,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192640,
+              "tx_id": 195422171,
+              "local_index": 40,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.5107485271291807e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192656,
+              "tx_id": 66510610,
+              "local_index": 41,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9687379598617554,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192696,
+              "tx_id": 66506397,
+              "local_index": 42,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.926876425743103,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192710,
+              "tx_id": 195422169,
+              "local_index": 43,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.9713466763496399,
+              "predicted_class": "illicit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 192845,
+              "tx_id": 195422125,
+              "local_index": 44,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.048999346792697906,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193161,
+              "tx_id": 195422334,
+              "local_index": 45,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 2.9892316888435744e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193180,
+              "tx_id": 194378009,
+              "local_index": 46,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 0.0006183647201396525,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193198,
+              "tx_id": 50306363,
+              "local_index": 47,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.6104004316730425e-05,
+              "predicted_class": "licit",
+              "true_label": "unknown",
+              "is_center": false
+            },
+            {
+              "node_id": 193208,
+              "tx_id": 22204803,
+              "local_index": 48,
+              "hop": 1,
+              "time_step": 46,
+              "risk": 1.849809774757613e-13,
+              "predicted_class": "licit",
+              "true_label": "licit",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 4,
+              "target": 2
+            },
+            {
+              "source": 25,
+              "target": 2
+            },
+            {
+              "source": 26,
+              "target": 6
+            },
+            {
+              "source": 14,
+              "target": 22
+            },
+            {
+              "source": 32,
+              "target": 2
+            },
+            {
+              "source": 27,
+              "target": 2
+            },
+            {
+              "source": 24,
+              "target": 2
+            },
+            {
+              "source": 20,
+              "target": 18
+            },
+            {
+              "source": 44,
+              "target": 2
+            },
+            {
+              "source": 6,
+              "target": 2
+            },
+            {
+              "source": 31,
+              "target": 2
+            },
+            {
+              "source": 30,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 2
+            },
+            {
+              "source": 12,
+              "target": 2
+            },
+            {
+              "source": 25,
+              "target": 27
+            },
+            {
+              "source": 19,
+              "target": 2
+            },
+            {
+              "source": 5,
+              "target": 2
+            },
+            {
+              "source": 29,
+              "target": 2
+            },
+            {
+              "source": 0,
+              "target": 2
+            },
+            {
+              "source": 9,
+              "target": 2
+            },
+            {
+              "source": 21,
+              "target": 2
+            },
+            {
+              "source": 35,
+              "target": 2
+            },
+            {
+              "source": 16,
+              "target": 2
+            },
+            {
+              "source": 41,
+              "target": 2
+            },
+            {
+              "source": 23,
+              "target": 2
+            },
+            {
+              "source": 42,
+              "target": 2
+            },
+            {
+              "source": 43,
+              "target": 2
+            },
+            {
+              "source": 33,
+              "target": 2
+            },
+            {
+              "source": 22,
+              "target": 23
+            },
+            {
+              "source": 38,
+              "target": 2
+            },
+            {
+              "source": 3,
+              "target": 2
+            },
+            {
+              "source": 39,
+              "target": 2
+            },
+            {
+              "source": 48,
+              "target": 2
+            },
+            {
+              "source": 40,
+              "target": 2
+            },
+            {
+              "source": 15,
+              "target": 2
+            },
+            {
+              "source": 17,
+              "target": 2
+            },
+            {
+              "source": 46,
+              "target": 2
+            },
+            {
+              "source": 37,
+              "target": 2
+            },
+            {
+              "source": 20,
+              "target": 2
+            },
+            {
+              "source": 10,
+              "target": 2
+            },
+            {
+              "source": 17,
+              "target": 8
+            },
+            {
+              "source": 18,
+              "target": 2
+            },
+            {
+              "source": 7,
+              "target": 2
+            },
+            {
+              "source": 45,
+              "target": 2
+            },
+            {
+              "source": 36,
+              "target": 2
+            },
+            {
+              "source": 8,
+              "target": 9
+            },
+            {
+              "source": 28,
+              "target": 2
+            },
+            {
+              "source": 11,
+              "target": 12
+            },
+            {
+              "source": 47,
+              "target": 2
+            },
+            {
+              "source": 13,
+              "target": 2
+            },
+            {
+              "source": 34,
+              "target": 2
+            },
+            {
+              "source": 22,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 49,
+            "n_edges": 53,
+            "n_one_hop": 45,
+            "n_one_hop_high_risk": 7,
+            "n_two_hop": 3,
+            "n_two_hop_high_risk": 0,
+            "mean_one_hop_risk": 0.1515708056593187,
+            "mean_neighbourhood_risk": 0.14631891316618592,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 25.010730743408203,
+              "relative_importance": 0.01821109838783741
+            },
+            {
+              "feature_index": 156,
+              "block": "aggregated",
+              "importance": 21.15918731689453,
+              "relative_importance": 0.015406668186187744
+            },
+            {
+              "feature_index": 90,
+              "block": "local",
+              "importance": 19.851158142089844,
+              "relative_importance": 0.014454251155257225
+            },
+            {
+              "feature_index": 154,
+              "block": "aggregated",
+              "importance": 19.295047760009766,
+              "relative_importance": 0.014049329794943333
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 16.675952911376953,
+              "relative_importance": 0.012142284773290157
+            },
+            {
+              "feature_index": 136,
+              "block": "aggregated",
+              "importance": 16.09679412841797,
+              "relative_importance": 0.011720580980181694
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 14.875837326049805,
+              "relative_importance": 0.010831563733518124
+            },
+            {
+              "feature_index": 114,
+              "block": "aggregated",
+              "importance": 14.148165702819824,
+              "relative_importance": 0.010301723144948483
+            },
+            {
+              "feature_index": 143,
+              "block": "aggregated",
+              "importance": 13.949131965637207,
+              "relative_importance": 0.010156800970435143
+            },
+            {
+              "feature_index": 144,
+              "block": "aggregated",
+              "importance": 13.023712158203125,
+              "relative_importance": 0.009482973255217075
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 190065,
+              "target": 189916,
+              "importance": 0.10878853499889374
+            },
+            {
+              "source": 191859,
+              "target": 189916,
+              "importance": 0.10807881504297256
+            },
+            {
+              "source": 191531,
+              "target": 189916,
+              "importance": 0.1070796400308609
+            },
+            {
+              "source": 189932,
+              "target": 189916,
+              "importance": 0.10657137632369995
+            },
+            {
+              "source": 192517,
+              "target": 189916,
+              "importance": 0.10442205518484116
+            },
+            {
+              "source": 192297,
+              "target": 189916,
+              "importance": 0.1044076532125473
+            },
+            {
+              "source": 189915,
+              "target": 189916,
+              "importance": 0.10387448966503143
+            },
+            {
+              "source": 190416,
+              "target": 189916,
+              "importance": 0.10320037603378296
+            },
+            {
+              "source": 190559,
+              "target": 189916,
+              "importance": 0.10298372060060501
+            },
+            {
+              "source": 190628,
+              "target": 189916,
+              "importance": 0.10241416841745377
+            }
+          ]
+        },
+        "summary": "Transaction 75078587 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 7 of 45 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.15.\n- The 2-hop neighbourhood contains 3 further transactions, 0 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #142 (aggregated), #156 (aggregated), #90 (local).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 201635,
+        "tx_id": 177602822,
+        "risk": 0.9999105930328369,
+        "true_label": "licit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 201634,
+              "tx_id": 161419973,
+              "local_index": 0,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.9540165066719055,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201635,
+              "tx_id": 177602822,
+              "local_index": 1,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.9999105930328369,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            },
+            {
+              "node_id": 202646,
+              "tx_id": 189778396,
+              "local_index": 2,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.9417839646339417,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 1
+            },
+            {
+              "source": 2,
+              "target": 0
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.9540165066719055,
+            "mean_neighbourhood_risk": 0.9479002356529236,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 73,
+              "block": "local",
+              "importance": 1.4391082525253296,
+              "relative_importance": 0.012517084367573261
+            },
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 1.3843439817428589,
+              "relative_importance": 0.012040754780173302
+            },
+            {
+              "feature_index": 74,
+              "block": "local",
+              "importance": 1.3303508758544922,
+              "relative_importance": 0.011571133509278297
+            },
+            {
+              "feature_index": 86,
+              "block": "local",
+              "importance": 1.3131495714187622,
+              "relative_importance": 0.011421519331634045
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 1.3125475645065308,
+              "relative_importance": 0.011416283436119556
+            },
+            {
+              "feature_index": 111,
+              "block": "aggregated",
+              "importance": 1.31113600730896,
+              "relative_importance": 0.0114040058106184
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.3057513236999512,
+              "relative_importance": 0.011357171460986137
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 1.251145839691162,
+              "relative_importance": 0.010882223024964333
+            },
+            {
+              "feature_index": 85,
+              "block": "local",
+              "importance": 1.2470070123672485,
+              "relative_importance": 0.01084622461348772
+            },
+            {
+              "feature_index": 99,
+              "block": "aggregated",
+              "importance": 1.2442164421081543,
+              "relative_importance": 0.010821952484548092
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 202646,
+              "target": 201634,
+              "importance": 0.925130307674408
+            },
+            {
+              "source": 201634,
+              "target": 201635,
+              "importance": 0.8685178160667419
+            }
+          ]
+        },
+        "summary": "Transaction 177602822 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.95.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #73 (local), #142 (aggregated), #74 (local).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 202654,
+        "tx_id": 159446405,
+        "risk": 0.9999032020568848,
+        "true_label": "licit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 201634,
+              "tx_id": 161419973,
+              "local_index": 0,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.9540165066719055,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 201635,
+              "tx_id": 177602822,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.9999105930328369,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 202654,
+              "tx_id": 159446405,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.9999032020568848,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            }
+          ],
+          "edges": [
+            {
+              "source": 0,
+              "target": 1
+            },
+            {
+              "source": 1,
+              "target": 2
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.9999105930328369,
+            "mean_neighbourhood_risk": 0.9769635498523712,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 86,
+              "block": "local",
+              "importance": 1.6124465465545654,
+              "relative_importance": 0.01237616129219532
+            },
+            {
+              "feature_index": 85,
+              "block": "local",
+              "importance": 1.5743948221206665,
+              "relative_importance": 0.01208409946411848
+            },
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 1.5655871629714966,
+              "relative_importance": 0.012016497552394867
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.5433109998703003,
+              "relative_importance": 0.011845518834888935
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 1.5309371948242188,
+              "relative_importance": 0.011750545352697372
+            },
+            {
+              "feature_index": 142,
+              "block": "aggregated",
+              "importance": 1.4921845197677612,
+              "relative_importance": 0.01145310327410698
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 1.4876856803894043,
+              "relative_importance": 0.011418572627007961
+            },
+            {
+              "feature_index": 99,
+              "block": "aggregated",
+              "importance": 1.4447548389434814,
+              "relative_importance": 0.011089061386883259
+            },
+            {
+              "feature_index": 91,
+              "block": "local",
+              "importance": 1.428758144378662,
+              "relative_importance": 0.010966280475258827
+            },
+            {
+              "feature_index": 102,
+              "block": "aggregated",
+              "importance": 1.4138314723968506,
+              "relative_importance": 0.01085171289741993
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 201634,
+              "target": 201635,
+              "importance": 0.9086213111877441
+            },
+            {
+              "source": 201635,
+              "target": 202654,
+              "importance": 0.7655824422836304
+            }
+          ]
+        },
+        "summary": "Transaction 159446405 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 1.00.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #86 (local), #85 (local), #157 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      },
+      {
+        "node_index": 203090,
+        "tx_id": 194027152,
+        "risk": 0.9997523427009583,
+        "true_label": "licit",
+        "time_step": 49,
+        "subgraph": {
+          "nodes": [
+            {
+              "node_id": 202180,
+              "tx_id": 194027144,
+              "local_index": 0,
+              "hop": 2,
+              "time_step": 49,
+              "risk": 0.9948939085006714,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 202181,
+              "tx_id": 89749980,
+              "local_index": 1,
+              "hop": 1,
+              "time_step": 49,
+              "risk": 0.936418354511261,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": false
+            },
+            {
+              "node_id": 203090,
+              "tx_id": 194027152,
+              "local_index": 2,
+              "hop": 0,
+              "time_step": 49,
+              "risk": 0.9997523427009583,
+              "predicted_class": "illicit",
+              "true_label": "licit",
+              "is_center": true
+            }
+          ],
+          "edges": [
+            {
+              "source": 1,
+              "target": 2
+            },
+            {
+              "source": 0,
+              "target": 1
+            }
+          ],
+          "statistics": {
+            "n_nodes": 3,
+            "n_edges": 2,
+            "n_one_hop": 1,
+            "n_one_hop_high_risk": 1,
+            "n_two_hop": 1,
+            "n_two_hop_high_risk": 1,
+            "mean_one_hop_risk": 0.936418354511261,
+            "mean_neighbourhood_risk": 0.9656561315059662,
+            "n_known_illicit_neighbours": 0,
+            "truncated": false
+          }
+        },
+        "attribution": {
+          "method": "GNNExplainer",
+          "epochs": 200,
+          "top_features": [
+            {
+              "feature_index": 157,
+              "block": "aggregated",
+              "importance": 1.4847404956817627,
+              "relative_importance": 0.012515704147517681
+            },
+            {
+              "feature_index": 86,
+              "block": "local",
+              "importance": 1.4672303199768066,
+              "relative_importance": 0.012368100695312023
+            },
+            {
+              "feature_index": 138,
+              "block": "aggregated",
+              "importance": 1.4663774967193604,
+              "relative_importance": 0.012360911816358566
+            },
+            {
+              "feature_index": 85,
+              "block": "local",
+              "importance": 1.4501063823699951,
+              "relative_importance": 0.012223754078149796
+            },
+            {
+              "feature_index": 147,
+              "block": "aggregated",
+              "importance": 1.3639397621154785,
+              "relative_importance": 0.011497407220304012
+            },
+            {
+              "feature_index": 139,
+              "block": "aggregated",
+              "importance": 1.358140468597412,
+              "relative_importance": 0.011448522098362446
+            },
+            {
+              "feature_index": 91,
+              "block": "local",
+              "importance": 1.3514297008514404,
+              "relative_importance": 0.011391952633857727
+            },
+            {
+              "feature_index": 135,
+              "block": "aggregated",
+              "importance": 1.345449686050415,
+              "relative_importance": 0.01134154386818409
+            },
+            {
+              "feature_index": 74,
+              "block": "local",
+              "importance": 1.3440883159637451,
+              "relative_importance": 0.011330068111419678
+            },
+            {
+              "feature_index": 73,
+              "block": "local",
+              "importance": 1.3269333839416504,
+              "relative_importance": 0.011185459792613983
+            }
+          ],
+          "top_edges": [
+            {
+              "source": 202180,
+              "target": 202181,
+              "importance": 0.922892689704895
+            },
+            {
+              "source": 202181,
+              "target": 203090,
+              "importance": 0.8585312366485596
+            }
+          ]
+        },
+        "summary": "Transaction 194027152 has an estimated illicit probability of 1.00 (HIGH RISK at the frozen threshold of 0.76).\n\nLocal network context:\n- 1 of 1 directly connected transactions are also scored above threshold.\n- Mean risk across direct neighbours: 0.94.\n- The 2-hop neighbourhood contains 1 further transactions, 1 of them above threshold.\n\nModel attribution:\n- Strongest contributing feature indices: #157 (aggregated), #86 (local), #138 (aggregated).\n- Elliptic feature columns are anonymised, so these are reported as indices and block membership only."
+      }
+    ]
+  }
+}
