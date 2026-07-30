@@ -1604,6 +1604,6 @@
         "val_pr_auc": 0.9157482953064154
       }
     ],
-    "train_seconds": 19.47
+    "train_seconds": 21.9
   }
 }

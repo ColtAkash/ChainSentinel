@@ -29,13 +29,15 @@ from src.utils import get_logger, load_json, save_json
 
 logger = get_logger("05_evaluate")
 
-MODEL_ORDER = ("logistic_regression", "random_forest", "graphsage", "gat")
+MODEL_ORDER = ("logistic_regression", "random_forest", "xgboost", "graphsage", "gat")
 METRIC_FILE = {
     "logistic_regression": "logreg.json",
     "random_forest": "random_forest.json",
+    "xgboost": "xgboost.json",
     "graphsage": "graphsage_summary.json",
     "gat": "gat_summary.json",
 }
+FEATURE_ONLY = ("logistic_regression", "random_forest", "xgboost")
 
 
 def load_probabilities(cfg) -> dict[str, np.ndarray]:
@@ -96,9 +98,7 @@ def main() -> None:
         logger.info(line)
 
     # --- F1 lift (derived statistic only) ----------------------------------------
-    best_baseline = max(
-        ("logistic_regression", "random_forest"), key=lambda n: records[n]["test"]["f1"]
-    )
+    best_baseline = max(FEATURE_ONLY, key=lambda n: records[n]["test"]["f1"])
     baseline_f1 = records[best_baseline]["test"]["f1"]
     lifts = {}
     for gnn in ("graphsage", "gat"):
@@ -133,7 +133,7 @@ def main() -> None:
                    window_label=f"test period (steps {test_lo}-{test_hi})")
     plot_roc_curves(test_curves, figures / "roc_curves.png")
 
-    short = {"logistic_regression": "logreg", "random_forest": "rf",
+    short = {"logistic_regression": "logreg", "random_forest": "rf", "xgboost": "xgboost",
              "graphsage": "graphsage", "gat": "gat"}
     for name in MODEL_ORDER:
         plot_confusion_matrix(

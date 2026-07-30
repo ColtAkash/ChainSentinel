@@ -11,9 +11,12 @@
   "models": [
     "logistic_regression",
     "random_forest",
+    "xgboost",
     "graphsage",
     "gat",
-    "graphsage_reverse_edges"
+    "graphsage_reverse_edges",
+    "graphsage_tuned",
+    "gat_tuned"
   ],
   "num_nodes": 203769,
   "num_edges": 234355,

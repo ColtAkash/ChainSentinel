@@ -14192,6 +14192,6 @@
     },
     "val_pr_auc": 0.4224693131869935,
     "validation_search": [],
-    "train_seconds": 0.73
+    "train_seconds": 0.64
   }
 }

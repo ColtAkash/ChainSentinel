@@ -21,10 +21,11 @@ from src.utils import get_logger, load_json, save_json
 
 logger = get_logger("06_alert_ranking")
 
-MODEL_ORDER = ("logistic_regression", "random_forest", "graphsage", "gat")
+MODEL_ORDER = ("logistic_regression", "random_forest", "xgboost", "graphsage", "gat")
 METRIC_FILE = {
     "logistic_regression": "logreg.json",
     "random_forest": "random_forest.json",
+    "xgboost": "xgboost.json",
     "graphsage": "graphsage_summary.json",
     "gat": "gat_summary.json",
 }

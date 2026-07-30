@@ -104,12 +104,17 @@ Leakage controls, all asserted in `tests/`:
 | | Model | Configuration |
 |---|---|---|
 | E1 | Logistic Regression | balanced weights, standardised features |
-| E2 | Random Forest | 300 trees, balanced, grid tuned on **validation** PR-AUC |
-| E3 | GraphSAGE | `SAGEConv(165,128)` → ReLU → Dropout(0.3) → `SAGEConv(128,2)` |
-| E4 | GAT | `GATConv(165,32,×4 heads)` → ELU → Dropout(0.3) → `GATConv(128,2)` |
+| E2 | Random Forest | 300 trees, balanced, 4-config grid on **validation** PR-AUC |
+| E3 | XGBoost | `scale_pos_weight` from train only, 4-config grid on validation |
+| E4 | GraphSAGE | `SAGEConv(165,128)` → ReLU → Dropout(0.3) → `SAGEConv(128,2)` |
+| E5 | GAT | `GATConv(165,32,×4 heads)` → ELU → Dropout(0.3) → `GATConv(128,2)` |
 
 GNNs: Adam (lr 0.01, wd 5e-4), 200 epochs full-batch, checkpoint selected on
 validation PR-AUC, **5 seeds**, class-weighted loss on training nodes only.
+
+**Every model is tuned on validation only.** The GNNs additionally get a 24-config
+search (§ *Was the comparison fair?*), so the headline comparison is not
+tuned-versus-untuned.
 
 ## 6. Results
 
@@ -119,6 +124,7 @@ validation PR-AUC, **5 seeds**, class-weighted loss on training nodes only.
 |---|---:|---:|---:|---:|---:|---:|
 | Logistic Regression | 0.041 | 0.124 | **0.062** | 0.050 | **0.753** | 0.041 |
 | Random Forest | 0.120 | 0.018 | 0.031 | **0.053** | 0.738 | 0.026 |
+| XGBoost | 0.097 | 0.018 | 0.030 | 0.042 | 0.644 | 0.029 |
 | GraphSAGE | 0.033 | 0.018 | 0.023 | 0.047 | 0.731 | 0.041 |
 | GAT | 0.032 | 0.018 | 0.023 | 0.036 | 0.662 | 0.031 |
 
@@ -134,9 +140,33 @@ Reported because the test window alone cannot separate the models.
 | Model | Precision | Recall | F1 | PR-AUC | ROC-AUC |
 |---|---:|---:|---:|---:|---:|
 | Logistic Regression | 0.493 | 0.643 | 0.558 | 0.423 | 0.907 |
-| **Random Forest** | **0.974** | **0.848** | **0.906** | **0.919** | **0.976** |
+| Random Forest | 0.974 | 0.848 | 0.906 | 0.919 | **0.976** |
+| **XGBoost** | **0.981** | **0.858** | **0.915** | **0.920** | 0.969 |
 | GraphSAGE | 0.865 | 0.708 | 0.779 | 0.810 | 0.941 |
 | GAT | 0.679 | 0.608 | 0.642 | 0.674 | 0.920 |
+
+### Was the comparison fair? Tuning the GNNs
+
+Random Forest got a validation grid search while the GNNs used blueprint
+defaults — so "tabular beats GNN" was partly tuned-versus-untuned.
+[`scripts/13_tune_gnn.py`](scripts/13_tune_gnn.py) runs 24 configurations per
+architecture (width × learning rate × dropout) on validation PR-AUC, then
+confirms each winner across 5 seeds.
+
+| Model | Budget | Val PR-AUC |
+|---|---|---:|
+| Random Forest | 4 configs | 0.9189 |
+| **XGBoost** | 4 configs | **0.9203** |
+| GraphSAGE (default) | none | 0.8097 |
+| GraphSAGE (tuned) | 24 configs | **0.8354 ± 0.0060** |
+| GAT (default) | none | 0.6739 |
+| GAT (tuned) | 24 configs | 0.6721 ± 0.0271 |
+
+**Tuning does not change the conclusion.** GraphSAGE gains +0.026; GAT is flat
+(−0.002, inside its ±0.027 seed spread). With comparable budgets on both sides the
+tabular models still lead by **≈0.085 PR-AUC**, an order of magnitude above seed
+noise. XGBoost edging past Random Forest matters too: the tabular ceiling is a
+property of the *features*, not of one algorithm.
 
 **Seed stability** (5 seeds, test): GraphSAGE F1 0.0198 ± 0.0062, GAT 0.0152 ± 0.0088.
 
@@ -312,9 +342,9 @@ block membership.
 
 ## 10. Demo
 
-FastAPI + Gradio in a single process. **All predictions are precomputed** into a
-6.2 MB artefact, so a request is a dictionary lookup — no forward pass, measured
-**0.9 ms** average response.
+FastAPI + Gradio in a single process. **All predictions are precomputed** into an
+8.4 MB artefact covering all eight model variants, so a request is a dictionary
+lookup — no forward pass, measured **~1 ms** average response.
 
 ![Example 2-hop transaction neighbourhood from the demo](results/figures/demo_subgraph_example.png)
 
@@ -385,6 +415,7 @@ python scripts/08_calibration.py         # thresholds + calibration
 python scripts/09_explain.py             # subgraphs + attributions
 python scripts/11_leakage_audit.py       # adversarial leakage + drift audit
 python scripts/06b_rolling_origin.py     # rolling-origin study (13 origins)
+python scripts/13_tune_gnn.py            # 24-config GNN search (fairness fix)
 python scripts/12_train_serving_model.py # reverse-edge GraphSAGE for the demo
 python scripts/10_export_predictions.py  # serving artefacts
 

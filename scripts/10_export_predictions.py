@@ -24,8 +24,8 @@ logger = get_logger("10_export")
 # strongest configuration found, so shipping the directed variant would deploy a
 # model our own experiments beat.
 SERVING_MODEL = "graphsage_reverse_edges"
-ALL_MODELS = ("logistic_regression", "random_forest", "graphsage", "gat",
-              "graphsage_reverse_edges")
+ALL_MODELS = ("logistic_regression", "random_forest", "xgboost", "graphsage", "gat",
+              "graphsage_reverse_edges", "graphsage_tuned", "gat_tuned")
 
 
 def main() -> None:

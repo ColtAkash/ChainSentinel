@@ -123,6 +123,7 @@ on **validation PR-AUC**, 5 seeds (42–46).
 |---|---:|---:|---:|---:|---:|---:|
 | Logistic Regression | 0.0410 | 0.1243 | **0.0617** | 0.0503 | **0.7528** | 0.0410 |
 | Random Forest | 0.1200 | 0.0178 | 0.0309 | **0.0530** | 0.7379 | 0.0260 |
+| XGBoost | 0.0968 | 0.0178 | 0.0300 | 0.0419 | 0.6440 | 0.0290 |
 | GraphSAGE | 0.0326 | 0.0178 | 0.0230 | 0.0469 | 0.7312 | 0.0410 |
 | GAT | 0.0316 | 0.0178 | 0.0227 | 0.0359 | 0.6620 | 0.0310 |
 
@@ -155,13 +156,45 @@ Reported because it is the only regime in which the models discriminate at all.
 | Model | Precision | Recall | F1 | PR-AUC | ROC-AUC | P@1000 |
 |---|---:|---:|---:|---:|---:|---:|
 | Logistic Regression | 0.4929 | 0.6433 | 0.5581 | 0.4225 | 0.9072 | 0.5070 |
-| **Random Forest** | **0.9736** | **0.8479** | **0.9064** | **0.9189** | **0.9757** | **0.7980** |
+| Random Forest | 0.9736 | 0.8479 | 0.9064 | 0.9189 | **0.9757** | 0.7980 |
+| **XGBoost** | **0.9812** | **0.8578** | **0.9154** | **0.9203** | 0.9694 | **0.8040** |
 | GraphSAGE | 0.8650 | 0.7079 | 0.7786 | 0.8097 | 0.9410 | 0.7150 |
 | GAT | 0.6789 | 0.6083 | 0.6417 | 0.6739 | 0.9199 | 0.6070 |
 
 These validation figures are consistent with the published Elliptic literature
 (Random Forest illicit F1 ≈ 0.8–0.9, GNNs meaningfully lower), which is the main
 evidence that the pipeline itself is sound rather than subtly broken.
+
+### Was the comparison fair? Tuning the GNNs
+
+In the tables above, Random Forest received a validation grid search while the
+GNNs used blueprint defaults — so "tabular beats GNN" was partly a tuned-versus-
+untuned comparison. `scripts/13_tune_gnn.py` closes that gap: 24 configurations
+per architecture (hidden width × learning rate × dropout), scored on validation
+PR-AUC only, each winner then confirmed across 5 seeds. XGBoost was added on the
+tabular side with a search of comparable size.
+
+| Model | Search budget | Val PR-AUC | Val F1 |
+|---|---|---:|---:|
+| Random Forest | 4 configs | 0.9189 | 0.9064 |
+| **XGBoost** | 4 configs | **0.9203** | — |
+| GraphSAGE (default) | none | 0.8097 | 0.7786 |
+| **GraphSAGE (tuned)** | 24 configs | **0.8354 ± 0.0060** | **0.7950 ± 0.0053** |
+| GAT (default) | none | 0.6739 | 0.6417 |
+| GAT (tuned) | 24 configs | 0.6721 ± 0.0271 | 0.6227 ± 0.0274 |
+
+Selected: GraphSAGE `hidden=256, lr=0.01, dropout=0.5`; GAT `hidden=256,
+lr=0.005, dropout=0.5`. Both prefer a wider layer and heavier dropout than the
+blueprint defaults.
+
+**Tuning does not change the conclusion.** GraphSAGE gains +0.026 PR-AUC and GAT
+is flat (−0.002, inside its own ±0.027 seed spread). With comparable search
+budgets on both sides, the tabular models still lead by **≈0.085 PR-AUC** — an
+order of magnitude larger than the seed noise (±0.006). Tuned GNN test-window
+performance remains near-random (GraphSAGE PR-AUC 0.0456 ± 0.0039).
+
+XGBoost edging past Random Forest also matters: it shows the tabular ceiling is a
+property of the *features*, not an artefact of one algorithm.
 
 ### Seed stability (5 seeds)
 
@@ -512,9 +545,14 @@ cleanly for both architectures (GraphSAGE +0.147, GAT +0.333 PR-AUC, both beyond
 genuinely being exploited.
 
 **2. That signal does not make the GNNs the best model here.** On the validation
-window, Random Forest on node features alone (PR-AUC 0.9189, F1 0.9064) beats the
-best GNN (GraphSAGE, 0.8097 / 0.7786) by a wide margin. On the test window every
-model collapses and the differences between them are not operationally meaningful.
+window, gradient-boosted trees on node features alone (XGBoost PR-AUC 0.9203,
+F1 0.9154; Random Forest 0.9189 / 0.9064) beat the best GNN (tuned GraphSAGE,
+0.8354 ± 0.0060) by ≈0.085 PR-AUC. That gap survives giving the GNNs a *larger*
+search budget than the tabular models, and it is an order of magnitude above seed
+noise. Two independent tree ensembles landing within 0.002 of each other, well
+above both GNNs, indicates a ceiling set by the features rather than by any one
+algorithm. On the test window every model collapses and the differences between
+them are not operationally meaningful.
 
 **The honest summary: graph structure adds information, but the Elliptic node
 features — which already include 72 neighbourhood-aggregated columns — capture

@@ -28,25 +28,52 @@ GRIDLINE = "#e1e0d9"
 AXIS = "#c3c2b7"
 
 # Fixed slot per model - validated all-pairs for CVD and normal vision.
+# Hue encodes model FAMILY, line style separates members within a family.
+#
+# Five distinct hues cannot clear the all-pairs colour-blindness and
+# normal-vision floors on this surface (red vs orange measures ΔE 7.1 normal
+# vision, well under the 15 floor), so adding XGBoost as a fifth hue would make
+# it visually indistinguishable from Random Forest - the exact pair a reader most
+# needs to compare. Four hues validate cleanly, so the two tree ensembles share
+# the orange family and are told apart by dash pattern plus the legend.
 MODEL_COLORS: dict[str, str] = {
-    "logistic_regression": "#2a78d6",   # blue
-    "random_forest": "#eb6834",         # orange
-    "graphsage": "#1baf7a",             # aqua
-    "gat": "#4a3aa7",                   # violet
+    "logistic_regression": "#2a78d6",        # blue   - linear
+    "random_forest": "#eb6834",              # orange - tree ensemble
+    "xgboost": "#eb6834",                    # orange - tree ensemble
+    "graphsage": "#1baf7a",                  # aqua   - GraphSAGE family
+    "graphsage_reverse_edges": "#1baf7a",
+    "graphsage_tuned": "#1baf7a",
+    "gat": "#4a3aa7",                        # violet - GAT family
+    "gat_tuned": "#4a3aa7",
 }
 MODEL_LINESTYLES: dict[str, Any] = {
     "logistic_regression": "-",
     "random_forest": (0, (5, 2)),
+    "xgboost": (0, (1, 1)),
     "graphsage": (0, (1, 1.5)),
+    "graphsage_reverse_edges": "-",
+    "graphsage_tuned": "-",
     "gat": (0, (4, 1.5, 1, 1.5)),
+    "gat_tuned": "-",
 }
-EXTRA_COLORS = ["#e34948", "#e87ba4", "#eda100", "#008300"]
+EXTRA_COLORS = ["#e87ba4", "#eda100", "#008300", "#898781"]
+
+# Bars cannot carry a dash pattern, so same-hue models are separated by hatch.
+MODEL_HATCH: dict[str, str] = {"xgboost": "///", "graphsage_tuned": "///", "gat_tuned": "///"}
+
+
+def model_hatch(name: str) -> str | None:
+    return MODEL_HATCH.get(name)
 
 MODEL_LABELS: dict[str, str] = {
     "logistic_regression": "Logistic Regression",
     "random_forest": "Random Forest",
+    "xgboost": "XGBoost",
     "graphsage": "GraphSAGE",
     "gat": "GAT",
+    "graphsage_reverse_edges": "GraphSAGE (+rev)",
+    "graphsage_tuned": "GraphSAGE (tuned)",
+    "gat_tuned": "GAT (tuned)",
 }
 
 BLUE_RAMP = LinearSegmentedColormap.from_list(
@@ -297,6 +324,8 @@ def plot_model_comparison(summary: dict[str, dict], metrics: Sequence[str], path
         colors = [model_color(n, i) for i, n in enumerate(names)]
         bars = ax.bar(
             range(len(names)), values, color=colors, width=0.62,
+            hatch=[model_hatch(n) for n in names],
+            edgecolor=SURFACE, linewidth=0.8,
             yerr=errors if any(errors) else None,
             error_kw={"ecolor": INK_MUTED, "elinewidth": 1.2, "capsize": 4},
         )
@@ -330,7 +359,8 @@ def plot_k_metric(
         offsets = np.arange(len(ks)) + i * width - 0.4 + width / 2
         values = [per_model[name][k] for k in ks]
         bars = ax.bar(offsets, values, width=width * 0.9,
-                      color=model_color(name, i), label=model_label(name))
+                      color=model_color(name, i), label=model_label(name),
+                      hatch=model_hatch(name), edgecolor=SURFACE, linewidth=0.6)
         for bar, value in zip(bars, values):
             ax.annotate(f"{value:.2f}", xy=(bar.get_x() + bar.get_width() / 2, value),
                         xytext=(0, 3), textcoords="offset points",
@@ -338,7 +368,10 @@ def plot_k_metric(
     ax.set_xticks(range(len(ks)), [f"K={k}" for k in ks])
     ax.set_ylabel(metric_name)
     ax.set_title(title)
-    ax.legend(loc="upper right", ncol=2)
+    # Legend sits outside the axes: with five series the in-plot placement
+    # collided with both the bars and their value labels.
+    ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), frameon=False)
+    ax.set_ylim(0, max(max(v.values()) for v in per_model.values()) * 1.18)
     fig.tight_layout()
     return _finish(fig, path)
 

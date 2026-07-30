@@ -138,3 +138,68 @@ def train_random_forest(data: Data, cfg: Config, seed: int = 42) -> BaselineResu
         train_seconds=elapsed,
         estimator=best_model,
     )
+
+
+def train_xgboost(data: Data, cfg: Config, seed: int = 42) -> BaselineResult:
+    """Gradient-boosted trees - the baseline most likely to beat Random Forest.
+
+    Class imbalance is handled with ``scale_pos_weight`` computed from the
+    **training** split only. Hyperparameters are selected on validation PR-AUC
+    using a grid of comparable size to the Random Forest search, so no baseline
+    receives a larger search budget than another.
+    """
+    import time
+
+    from xgboost import XGBClassifier
+
+    x, y, train_idx, val_idx = _split_arrays(data)
+    started = time.perf_counter()
+
+    n_pos = int((y[train_idx] == 1).sum())
+    n_neg = int((y[train_idx] == 0).sum())
+    scale_pos_weight = n_neg / max(n_pos, 1)
+
+    grid = [
+        {"max_depth": 6, "learning_rate": 0.1, "n_estimators": 400},
+        {"max_depth": 6, "learning_rate": 0.05, "n_estimators": 800},
+        {"max_depth": 10, "learning_rate": 0.1, "n_estimators": 400},
+        {"max_depth": 10, "learning_rate": 0.05, "n_estimators": 800},
+    ]
+
+    best_model, best_score, best_params, search = None, -np.inf, None, []
+    for candidate in grid:
+        model = XGBClassifier(
+            **candidate,
+            subsample=0.8,
+            colsample_bytree=0.8,
+            scale_pos_weight=scale_pos_weight,
+            objective="binary:logistic",
+            eval_metric="aucpr",
+            tree_method="hist",
+            random_state=seed,
+            n_jobs=-1,
+        )
+        model.fit(x[train_idx], y[train_idx], verbose=False)
+        score = float(average_precision_score(y[val_idx], model.predict_proba(x[val_idx])[:, 1]))
+        search.append({**candidate, "val_pr_auc": score})
+        logger.info("XGB candidate depth=%d lr=%.3g n=%d -> val PR-AUC %.4f",
+                    candidate["max_depth"], candidate["learning_rate"],
+                    candidate["n_estimators"], score)
+        if score > best_score:
+            best_model, best_score, best_params = model, score, candidate
+
+    elapsed = time.perf_counter() - started
+    probs = best_model.predict_proba(x)[:, 1].astype(np.float64)
+    logger.info("XGBoost selected %s in %.1fs | val PR-AUC %.4f",
+                best_params, elapsed, best_score)
+
+    return BaselineResult(
+        model_name="xgboost",
+        seed=seed,
+        node_probabilities=probs,
+        params={**best_params, "scale_pos_weight": scale_pos_weight, "random_state": seed},
+        val_pr_auc=best_score,
+        search=search,
+        train_seconds=elapsed,
+        estimator=best_model,
+    )

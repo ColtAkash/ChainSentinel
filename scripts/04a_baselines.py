@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 
-from src.baselines import train_logistic_regression, train_random_forest
+from src.baselines import train_logistic_regression, train_random_forest, train_xgboost
 from src.config import load_config, results_path
 from src.data_loader import load_processed
 from src.evaluate import evaluate_model
@@ -21,7 +21,11 @@ from src.utils import get_logger, save_json, set_seed
 
 logger = get_logger("04a_baselines")
 
-OUTPUT_NAMES = {"logistic_regression": "logreg", "random_forest": "random_forest"}
+OUTPUT_NAMES = {
+    "logistic_regression": "logreg",
+    "random_forest": "random_forest",
+    "xgboost": "xgboost",
+}
 
 
 def main() -> None:
@@ -35,7 +39,7 @@ def main() -> None:
     prob_dir = Path(cfg.paths["results_dir"]) / "predictions"
     prob_dir.mkdir(parents=True, exist_ok=True)
 
-    for trainer in (train_logistic_regression, train_random_forest):
+    for trainer in (train_logistic_regression, train_random_forest, train_xgboost):
         result = trainer(data, cfg, seed=cfg.seed)
         record = evaluate_model(
             data, result.node_probabilities, cfg, result.model_name,
