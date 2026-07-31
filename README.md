@@ -1,5 +1,9 @@
 # ChainSentinel — Detecting Illicit Bitcoin Transactions with Graph Neural Networks
 
+**Live demo:** [chainsentinel.onrender.com](https://chainsentinel.onrender.com)
+· **API docs:** [chainsentinel.onrender.com/api/docs](https://chainsentinel.onrender.com/api/docs)
+*(free-tier instance — spins down after 15 min idle; first request after that takes a few seconds to wake it up)*
+
 Temporal GNN-based AML risk scoring on the Elliptic Bitcoin transaction graph,
 evaluated against strong feature-only baselines and investigator-oriented
 alert-ranking metrics under a strict train-on-the-past / score-the-future protocol.
@@ -342,9 +346,20 @@ block membership.
 
 ## 10. Demo
 
+**🔗 Live: [chainsentinel.onrender.com](https://chainsentinel.onrender.com)**
+(Gradio UI at `/`, JSON API at `/api/*`, docs at `/api/docs`)
+
+Deployed on Render's free Docker tier — no torch/PyG/scikit-learn in the serving
+image, since inference is precomputed lookups only. See
+[`deploy/DEPLOY.md`](deploy/DEPLOY.md) to redeploy or adapt for another host, and
+[`deploy/verify_space.py`](deploy/verify_space.py) for the automated check that
+confirmed every endpoint (predictions, error codes, subgraph schema, the
+reliability disclosure below, and latency) against the live instance.
+
 FastAPI + Gradio in a single process. **All predictions are precomputed** into an
 8.4 MB artefact covering all eight model variants, so a request is a dictionary
-lookup — no forward pass, measured **~1 ms** average response.
+lookup — no forward pass, measured **~1 ms** average response locally
+(**~90 ms** over the network to the live Render instance).
 
 ![Example 2-hop transaction neighbourhood from the demo](results/figures/demo_subgraph_example.png)
 
