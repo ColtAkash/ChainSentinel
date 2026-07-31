@@ -19,7 +19,7 @@ services:
     dockerfilePath: ./deploy/Dockerfile.render
     dockerContext: .
     healthCheckPath: /health
-    envVars:
-      - key: PORT
-        value: 10000
     autoDeploy: true
+    # Render injects $PORT itself for Docker services; declaring it here would
+    # fight the platform's own value. The Dockerfile's CMD reads whatever
+    # Render sets, with a 7860 fallback for local `docker run`.

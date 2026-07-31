@@ -19,16 +19,20 @@ RUN useradd -m -u 1000 user
 USER user
 WORKDIR /home/user/app
 
-COPY --chown=user requirements-serving.txt ./
+COPY --chown=user deploy/requirements-serving.txt ./
 RUN pip install --user --upgrade pip \
     && pip install --user -r requirements-serving.txt
 
 COPY --chown=user app/ ./app/
+COPY --chown=user deploy/healthcheck.py ./healthcheck.py
 
 EXPOSE 7860
 
+# A separate script file avoids nested-quote parsing issues that inline
+# one-liners hit inconsistently across Docker builders (this broke on Render's
+# builder despite working locally with Docker Desktop's BuildKit).
 HEALTHCHECK --interval=30s --timeout=5s --start-period=30s --retries=3 \
-    CMD python -c "import os,urllib.request; urllib.request.urlopen(f'http://127.0.0.1:{os.environ.get(\"PORT\",7860)}/health')" || exit 1
+    CMD python healthcheck.py
 
 # Shell form so $PORT is expanded at container start, not at build time.
 CMD uvicorn app.app:app --host 0.0.0.0 --port ${PORT:-7860}
