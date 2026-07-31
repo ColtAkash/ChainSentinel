@@ -1,0 +1,25 @@
+# Render Blueprint - https://render.com/docs/blueprint-spec
+#
+# Deploys the ChainSentinel demo as a free Docker web service. Render reads this
+# file automatically when the repo is connected via "New > Blueprint", so no
+# manual dashboard configuration is needed beyond linking the GitHub repo.
+#
+# Free tier notes:
+#   - Service spins down after 15 minutes idle; the next request cold-starts it
+#     (build is already done, so this is a container start, not a rebuild).
+#   - 512 MB RAM. The serving image installs no torch/PyG/scikit-learn - only
+#     numpy, FastAPI and Gradio - specifically to fit this limit.
+#   - No credit card required for this tier.
+
+services:
+  - type: web
+    name: chainsentinel
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/Dockerfile.render
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 10000
+    autoDeploy: true

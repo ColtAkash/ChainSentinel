@@ -61,4 +61,4 @@ model forward pass.
 ## Source
 
 Full pipeline, ablations, leakage audit and rolling-origin study:
-[github.com/akashkannan/ChainSentinel](https://github.com/akashkannan/ChainSentinel)
+[github.com/akashiii098/ChainSentinel](https://github.com/akashiii098/ChainSentinel)

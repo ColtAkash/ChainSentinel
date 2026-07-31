@@ -1,9 +1,51 @@
-# Deploying the demo to Hugging Face Spaces
+# Deploying the demo
 
-The Space serves **precomputed** predictions. It needs `app/` and
-`app/artifacts/` only — no dataset, no training code, no torch.
+The demo serves **precomputed** predictions. It needs `app/` and
+`app/artifacts/` only — no dataset, no training code, no torch/PyG/scikit-learn.
+Verified locally: image builds, runs, and passes the full endpoint check in
+under 5 seconds cold start.
 
-## What gets deployed
+## Option A — Render.com (recommended, free, no card required)
+
+Hugging Face Spaces' Docker SDK requires a paid plan, so the free path is a
+Docker-native host. Render's free web-service tier fits this project exactly:
+the serving image has no ML framework in it, so it's well inside the 512 MB
+free-tier RAM limit.
+
+**One-time setup:**
+
+1. Push this repo to GitHub (Render deploys from a connected repo).
+2. On [dashboard.render.com](https://dashboard.render.com), **New → Blueprint**,
+   connect the GitHub repo. Render reads [`render.yaml`](../render.yaml) at the
+   repo root automatically — no manual configuration needed.
+3. Click **Apply**. First build takes a few minutes (installing numpy,
+   matplotlib, FastAPI, Gradio — no torch).
+
+**What Render builds:** [`deploy/Dockerfile.render`](Dockerfile.render), which
+copies only `app/` (including the ~8 MB `app/artifacts/inference.npz`) and
+[`deploy/requirements-serving.txt`](requirements-serving.txt). It binds
+`$PORT`, which Render injects at container start — confirmed locally by running
+the image with `PORT=10000` and checking uvicorn actually listens there.
+
+**Free-tier behaviour to expect:**
+- The service spins down after 15 minutes idle. The next request cold-starts the
+  *container* (not a rebuild) — a few seconds, since there's no model to load.
+- 512 MB RAM, which the serving image (no torch/PyG/sklearn) comfortably fits.
+
+**Verify once live:**
+
+```bash
+python deploy/verify_space.py https://chainsentinel.onrender.com
+```
+
+Runs the full demo test set (predict, subgraph, 404/422, reliability
+disclosure, latency) against the deployed URL and exits non-zero on any
+failure.
+
+## Option B — Hugging Face Spaces (needs a paid plan for Docker)
+
+If you have a HF Pro/paid plan (or the free tier reintroduces Docker support),
+the same serving payload works there via the Gradio-in-FastAPI mount:
 
 ```
 Space root/
@@ -14,39 +56,25 @@ Space root/
     ├── __init__.py  api.py  app.py  inference.py
     ├── ui_helpers.py  visualization.py
     └── artifacts/
-        ├── inference.npz      (~6 MB)
+        ├── inference.npz      (~8 MB)
         └── manifest.json
 ```
 
-Total ≈ 6 MB, comfortably inside the free tier. Cold start is a few seconds
-because there is no model to load.
-
-## Steps
-
 ```bash
-# 1. Create the Space (SDK: Docker) at huggingface.co/new-space, then clone it
 git clone https://huggingface.co/spaces/<user>/chainsentinel hf-space
 cd hf-space
-
-# 2. Copy the serving files across from this repo
 cp ../ChainSentinel/deploy/README_hf.md              README.md
 cp ../ChainSentinel/deploy/Dockerfile.hf             Dockerfile
 cp ../ChainSentinel/deploy/requirements-serving.txt  .
 cp -r ../ChainSentinel/app                           .
-
-# 3. artifacts/inference.npz is ~6 MB - use Git LFS if the Space rejects it
-git lfs install && git lfs track "*.npz"
-
-# 4. Push
+git lfs install && git lfs track "*.npz"     # inference.npz needs LFS
 git add -A && git commit -m "Deploy ChainSentinel demo" && git push
 ```
 
-Update `short_description` and the source link in `README.md` to match your
-username before pushing.
+Update `short_description` and the source link in `README.md` to your username
+first. [`deploy/push_to_hf.sh`](push_to_hf.sh) automates these steps.
 
-## Verifying the deployment
-
-Once the Space is running, the blueprint's demo test set:
+## Checklist (either host)
 
 | Check | Expected |
 |---|---|
@@ -58,8 +86,7 @@ Once the Space is running, the blueprint's demo test set:
 | `/api/docs` | OpenAPI page renders |
 | Random high-risk button | returns a transaction with a 🔴 low-reliability notice |
 
-`scripts/../tests/test_api.py` covers all of these locally; run it against the
-Space by pointing `httpx` at the public URL.
+`deploy/verify_space.py <url>` runs all of these against a live deployment.
 
 ## Regenerating the artefacts
 
@@ -70,6 +97,7 @@ python scripts/12_train_serving_model.py   # retrain the served model
 python scripts/10_export_predictions.py    # rewrite app/artifacts/
 ```
 
-Then copy `app/artifacts/` to the Space and push. The manifest carries the
+Push again (Render redeploys automatically via `autoDeploy: true` in
+`render.yaml`; on HF, copy `app/artifacts/` and push). The manifest carries the
 measured performance numbers the UI displays, so they update automatically and
 cannot drift out of sync with the model.

@@ -1,0 +1,34 @@
+# Render.com web service image (Docker runtime, free tier).
+#
+# Render assigns the listen port via the $PORT env var at runtime rather than a
+# fixed value, so the CMD reads it with a fallback for local testing. Everything
+# else is identical to deploy/Dockerfile.hf: serving needs only app/artifacts/,
+# so this never installs torch, torch-geometric or scikit-learn.
+
+FROM python:3.12-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    HOME=/home/user \
+    PATH=/home/user/.local/bin:$PATH \
+    MPLCONFIGDIR=/tmp/matplotlib \
+    PORT=7860
+
+RUN useradd -m -u 1000 user
+USER user
+WORKDIR /home/user/app
+
+COPY --chown=user requirements-serving.txt ./
+RUN pip install --user --upgrade pip \
+    && pip install --user -r requirements-serving.txt
+
+COPY --chown=user app/ ./app/
+
+EXPOSE 7860
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=30s --retries=3 \
+    CMD python -c "import os,urllib.request; urllib.request.urlopen(f'http://127.0.0.1:{os.environ.get(\"PORT\",7860)}/health')" || exit 1
+
+# Shell form so $PORT is expanded at container start, not at build time.
+CMD uvicorn app.app:app --host 0.0.0.0 --port ${PORT:-7860}
