@@ -18,7 +18,6 @@ from typing import Any
 
 import numpy as np
 from fastapi import APIRouter, FastAPI, HTTPException, Query
-from fastapi.responses import RedirectResponse
 
 from .inference import get_store
 
@@ -116,9 +115,9 @@ def create_app() -> FastAPI:
         get_store()
         return {"status": "ok"}
 
-    @app.get("/", include_in_schema=False)
-    def root() -> RedirectResponse:
-        return RedirectResponse(url="/api/docs")
+    # No route is registered at "/" here: app/app.py mounts the Gradio UI at "/"
+    # via gr.mount_gradio_app. An explicit FastAPI route at the same path would
+    # take priority over the mount and make the UI unreachable.
 
     return app
 
