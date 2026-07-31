@@ -8,7 +8,8 @@
 #   - Service spins down after 15 minutes idle; the next request cold-starts it
 #     (build is already done, so this is a container start, not a rebuild).
 #   - 512 MB RAM. The serving image installs no torch/PyG/scikit-learn - only
-#     numpy, FastAPI and Gradio - specifically to fit this limit.
+#     numpy and FastAPI (the frontend/ React app is built separately in a Node
+#     stage and served as static files) - specifically to fit this limit.
 #   - No credit card required for this tier.
 
 services:

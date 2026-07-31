@@ -9,8 +9,9 @@
 #   pip install -U "huggingface_hub[cli]"
 #   hf auth login
 #
-# The Space must be created with SDK = Docker. This app runs FastAPI + Gradio in
-# one process on port 7860, which the Gradio SDK cannot host.
+# The Space must be created with SDK = Docker. This app builds a React frontend
+# and serves it alongside the FastAPI JSON API on port 7860 - the Gradio SDK
+# cannot host that.
 
 set -euo pipefail
 
@@ -28,9 +29,10 @@ echo "==> Staging serving payload"
 cp "$REPO_ROOT/deploy/README_hf.md"             README.md
 cp "$REPO_ROOT/deploy/Dockerfile.hf"            Dockerfile
 cp "$REPO_ROOT/deploy/requirements-serving.txt" .
-rm -rf app
+rm -rf app frontend
 cp -r "$REPO_ROOT/app" .
-find app -type d -name __pycache__ -exec rm -rf {} + 2>/dev/null || true
+cp -r "$REPO_ROOT/frontend" .
+find app frontend -type d \( -name __pycache__ -o -name node_modules -o -name dist \) -prune -exec rm -rf {} + 2>/dev/null || true
 
 # Point the README's source link at this user rather than the placeholder.
 sed -i.bak "s|github.com/akashkannan/ChainSentinel|github.com/$USER/ChainSentinel|g" README.md
@@ -39,7 +41,8 @@ rm -f README.md.bak
 echo "==> Verifying payload"
 for required in README.md Dockerfile requirements-serving.txt \
                 app/app.py app/api.py app/inference.py \
-                app/artifacts/inference.npz app/artifacts/manifest.json; do
+                app/artifacts/inference.npz app/artifacts/manifest.json \
+                frontend/package.json frontend/src/App.tsx; do
     [ -e "$required" ] || { echo "MISSING: $required" >&2; exit 1; }
 done
 # Guard against ever shipping the dataset or training code.
@@ -47,7 +50,7 @@ if find . -path ./.git -prune -o -name 'elliptic_txs*' -print | grep -q .; then
     echo "REFUSING TO PUSH: dataset files present" >&2
     exit 1
 fi
-echo "    payload $(du -sh . --exclude=.git | cut -f1), $(find app -type f | wc -l) app files"
+echo "    payload $(du -sh . --exclude=.git | cut -f1), $(find app frontend/src -type f | wc -l) source files"
 
 # inference.npz is ~8 MB; LFS keeps the Space repo healthy.
 git lfs install --local >/dev/null 2>&1 || true

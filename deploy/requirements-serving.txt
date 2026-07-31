@@ -1,14 +1,12 @@
-# Serving-only dependencies for the Hugging Face Space.
+# Serving-only dependencies.
 #
-# The demo reads precomputed scores from app/artifacts/inference.npz and does no
-# model inference, so torch, torch-geometric and scikit-learn are deliberately
-# absent - they are training-time dependencies only. This keeps the Space image
-# small and its cold start fast.
+# The backend reads precomputed scores from app/artifacts/inference.npz and
+# does no model inference and no server-side rendering (the React frontend in
+# frontend/ handles all UI and graph drawing) - so torch, torch-geometric,
+# scikit-learn, matplotlib, networkx and gradio are all deliberately absent.
+# This keeps the image small and cold start fast on the free tier.
 
 numpy==2.5.1
-matplotlib==3.11.1
-networkx==3.6.1
 fastapi==0.141.1
 uvicorn[standard]==0.52.0
-gradio==6.21.0
 pydantic==2.13.4

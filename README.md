@@ -347,7 +347,7 @@ block membership.
 ## 10. Demo
 
 **🔗 Live: [chainsentinel.onrender.com](https://chainsentinel.onrender.com)**
-(Gradio UI at `/`, JSON API at `/api/*`, docs at `/api/docs`)
+(React UI at `/`, JSON API at `/api/*`, docs at `/api/docs`)
 
 Deployed on Render's free Docker tier — no torch/PyG/scikit-learn in the serving
 image, since inference is precomputed lookups only. See
@@ -356,9 +356,9 @@ image, since inference is precomputed lookups only. See
 confirmed every endpoint (predictions, error codes, subgraph schema, the
 reliability disclosure below, and latency) against the live instance.
 
-FastAPI + Gradio in a single process. **All predictions are precomputed** into an
-8.4 MB artefact covering all eight model variants, so a request is a dictionary
-lookup — no forward pass, measured **~1 ms** average response locally
+FastAPI backend, React + Vite frontend. **All predictions are precomputed** into
+an 8.4 MB artefact covering all eight model variants, so a request is a
+dictionary lookup — no forward pass, measured **~1 ms** average response locally
 (**~90 ms** over the network to the live Render instance).
 
 ![Example 2-hop transaction neighbourhood from the demo](results/figures/demo_subgraph_example.png)
@@ -384,18 +384,23 @@ scoring 0.97 returns:
 > 43–49), which follows a dark-market shutdown. The model scores PR-AUC 0.0421
 > there against a random baseline of 0.0253 — close to no better than chance.
 
-The landing page states the same thing in a table before the user scores anything.
-A demo that displayed a confident 0.97 from a near-random model would contradict
-the project's own evaluation, which is exactly the failure mode this project is
-about.
+A demo that displayed a confident 0.97 from a near-random model without that
+disclosure would contradict the project's own evaluation, which is exactly the
+failure mode this project is about.
+
+Build and run:
 
 ```bash
+cd frontend && npm install && npm run build && cd ..
 uvicorn app.app:app --host 0.0.0.0 --port 7860
 ```
 
+or, for frontend development with hot reload, run `npm run dev` in `frontend/`
+alongside the backend — Vite proxies `/api/*` to it (see `frontend/vite.config.ts`).
+
 | Route | Purpose |
 |---|---|
-| `/` | Gradio investigator UI |
+| `/` | React investigator UI (`frontend/`, built to `frontend/dist/`) |
 | `/api/predict/{node_id}` | risk score (404 unknown id, 422 malformed) |
 | `/api/subgraph/{node_id}` | 2-hop neighbourhood, capped for readability |
 | `/api/random_high_risk` | a random above-threshold test transaction |
@@ -452,8 +457,9 @@ Full numbers: [`results/summary.md`](results/summary.md).
 src/          data_loader · temporal_split · models · train · metrics · evaluate
               baselines · calibration · explain · rolling · plots · config · utils
 scripts/      01–12, one per pipeline stage
-app/          FastAPI API · Gradio UI · precomputed inference store · visualization
-deploy/       Hugging Face Space Dockerfile, serving requirements, DEPLOY.md
+app/          FastAPI API · precomputed inference store
+frontend/     React + Vite UI (api.ts client, RiskCard/SubgraphView/NeighbourTable)
+deploy/       Render + Hugging Face Dockerfiles, serving requirements, DEPLOY.md
 tests/        data · masks · metrics · api · leakage · rolling  (83 tests)
 results/      metrics/ · figures/ · predictions/ · checkpoints/ · summary.md
 ```

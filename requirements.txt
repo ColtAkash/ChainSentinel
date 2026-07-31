@@ -25,10 +25,9 @@ xgboost==3.3.0
 matplotlib==3.11.1
 networkx==3.6.1
 
-# Serving
+# Serving (frontend/ is a separate React + Vite app; see frontend/package.json)
 fastapi==0.141.1
 uvicorn[standard]==0.52.0
-gradio==6.21.0
 pydantic==2.13.4
 
 # Config, utilities, tests

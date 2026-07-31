@@ -1,9 +1,20 @@
 # Render.com web service image (Docker runtime, free tier).
 #
-# Render assigns the listen port via the $PORT env var at runtime rather than a
-# fixed value, so the CMD reads it with a fallback for local testing. Everything
-# else is identical to deploy/Dockerfile.hf: serving needs only app/artifacts/,
-# so this never installs torch, torch-geometric or scikit-learn.
+# Two stages: build the React frontend with Node, then serve it (as static
+# files) plus the JSON API with a lean Python image. Render assigns the listen
+# port via the $PORT env var at runtime rather than a fixed value, so the CMD
+# reads it with a fallback for local testing.
+#
+# The Python stage never installs torch/torch-geometric/scikit-learn - serving
+# is precomputed lookups only, so those training-time dependencies would be
+# dead weight against the free tier's 512 MB RAM limit.
+
+FROM node:22-slim AS frontend-build
+WORKDIR /frontend
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ ./
+RUN npm run build
 
 FROM python:3.12-slim
 
@@ -25,6 +36,7 @@ RUN pip install --user --upgrade pip \
 
 COPY --chown=user app/ ./app/
 COPY --chown=user deploy/healthcheck.py ./healthcheck.py
+COPY --chown=user --from=frontend-build /frontend/dist ./frontend/dist
 
 EXPOSE 7860
 

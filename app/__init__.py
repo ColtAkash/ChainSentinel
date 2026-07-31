@@ -1,1 +1,1 @@
-"""ChainSentinel demo application (FastAPI + Gradio, precomputed inference)."""
+"""ChainSentinel demo application (FastAPI backend, precomputed inference)."""

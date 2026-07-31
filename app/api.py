@@ -115,9 +115,10 @@ def create_app() -> FastAPI:
         get_store()
         return {"status": "ok"}
 
-    # No route is registered at "/" here: app/app.py mounts the Gradio UI at "/"
-    # via gr.mount_gradio_app. An explicit FastAPI route at the same path would
-    # take priority over the mount and make the UI unreachable.
+    # No route is registered at "/" here: app/app.py serves the built React
+    # frontend (frontend/dist) at "/" and adds a catch-all SPA fallback. Both
+    # are registered on the app returned by this function, after this call, so
+    # they don't need to live in this module.
 
     return app
 

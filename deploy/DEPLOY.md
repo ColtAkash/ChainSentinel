@@ -18,8 +18,8 @@ free-tier RAM limit.
 2. On [dashboard.render.com](https://dashboard.render.com), **New → Blueprint**,
    connect the GitHub repo. Render reads [`render.yaml`](../render.yaml) at the
    repo root automatically — no manual configuration needed.
-3. Click **Apply**. First build takes a few minutes (installing numpy,
-   matplotlib, FastAPI, Gradio — no torch).
+3. Click **Apply**. First build takes a few minutes (Node stage builds the
+   React frontend, Python stage installs numpy + FastAPI — no torch).
 
 **What Render builds:** [`deploy/Dockerfile.render`](Dockerfile.render), which
 copies only `app/` (including the ~8 MB `app/artifacts/inference.npz`) and
@@ -45,19 +45,22 @@ failure.
 ## Option B — Hugging Face Spaces (needs a paid plan for Docker)
 
 If you have a HF Pro/paid plan (or the free tier reintroduces Docker support),
-the same serving payload works there via the Gradio-in-FastAPI mount:
+the same serving payload works there. `deploy/Dockerfile.hf` builds the React
+frontend the same way as the Render image:
 
 ```
 Space root/
 ├── README.md                  <- deploy/README_hf.md (YAML front-matter required)
 ├── Dockerfile                 <- deploy/Dockerfile.hf
 ├── requirements-serving.txt   <- deploy/requirements-serving.txt
-└── app/
-    ├── __init__.py  api.py  app.py  inference.py
-    ├── ui_helpers.py  visualization.py
-    └── artifacts/
-        ├── inference.npz      (~8 MB)
-        └── manifest.json
+├── app/
+│   ├── __init__.py  api.py  app.py  inference.py
+│   └── artifacts/
+│       ├── inference.npz      (~8 MB)
+│       └── manifest.json
+└── frontend/                  <- source only; Dockerfile builds it inside the image
+    ├── package.json  package-lock.json
+    └── src/
 ```
 
 ```bash
@@ -67,6 +70,8 @@ cp ../ChainSentinel/deploy/README_hf.md              README.md
 cp ../ChainSentinel/deploy/Dockerfile.hf             Dockerfile
 cp ../ChainSentinel/deploy/requirements-serving.txt  .
 cp -r ../ChainSentinel/app                           .
+cp -r ../ChainSentinel/frontend                      .
+rm -rf frontend/node_modules frontend/dist           # source only; image builds it
 git lfs install && git lfs track "*.npz"     # inference.npz needs LFS
 git add -A && git commit -m "Deploy ChainSentinel demo" && git push
 ```

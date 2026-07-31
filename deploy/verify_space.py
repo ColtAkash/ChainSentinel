@@ -92,7 +92,7 @@ def main() -> int:
     check("OpenAPI docs", client.get("/api/docs").status_code == 200)
     schema = client.get("/api/openapi.json").json()
     check("predict route documented", "/api/predict/{node_id}" in schema["paths"])
-    check("Gradio UI serves", client.get("/").status_code == 200)
+    check("React UI serves", client.get("/").status_code == 200)
 
     print("== latency (20 lookups) ==")
     start = time.perf_counter()
