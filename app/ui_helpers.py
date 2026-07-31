@@ -77,11 +77,6 @@ def risk_summary_markdown(record: dict[str, Any], stats: dict[str, Any], thresho
                 f"ground-truth illicit label."
             )
 
-    lines += [
-        "",
-        "> Scores are estimated illicit probabilities from a model trained only on "
-        "historical time steps. They are decision support, not a determination of criminality.",
-    ]
     return "\n".join(lines)
 
 
